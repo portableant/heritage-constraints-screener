@@ -445,7 +445,11 @@ function renderNearbyDataCentres(originLngLat, label) {
       const id = btn.getAttribute('data-dc-id');
       const feature = dataCentreFeatures.find((f) => f.properties?.id === id);
       if (!feature) return;
-      document.getElementById('dc-overlay')?.classList.add('hidden');
+      const overlay = document.getElementById('dc-overlay');
+      if (overlay) {
+        overlay.classList.add('hidden');
+        overlay.classList.remove('flex');
+      }
       const coords = feature.geometry.coordinates;
       map.setSite(turf.point(coords, { ...feature.properties, _isDataCentre: true }), {
         fly: true,
@@ -459,14 +463,18 @@ document.getElementById('btn-dc-near-me')?.addEventListener('click', () => {
   const overlay = document.getElementById('dc-overlay');
   if (!overlay) return;
   const willOpen = overlay.classList.contains('hidden');
-  overlay.classList.toggle('hidden');
+  overlay.classList.toggle('hidden', !willOpen);
+  overlay.classList.toggle('flex', willOpen);
   if (willOpen) {
     renderNearbyDataCentres(map.map.getCenter(), 'current map centre');
   }
 });
 
 document.getElementById('dc-overlay-close')?.addEventListener('click', () => {
-  document.getElementById('dc-overlay')?.classList.add('hidden');
+  const overlay = document.getElementById('dc-overlay');
+  if (!overlay) return;
+  overlay.classList.add('hidden');
+  overlay.classList.remove('flex');
 });
 
 document.getElementById('dc-use-map-center')?.addEventListener('click', () => {
