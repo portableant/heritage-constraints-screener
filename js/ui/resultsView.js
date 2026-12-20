@@ -193,11 +193,29 @@ export class ResultsView {
             })
             .join('');
 
+    const dcProps = state.siteFeature?.properties?._isDataCentre ? state.siteFeature.properties : null;
+    const dcBannerHtml = dcProps
+      ? `<div class="p-3 rounded-lg border border-cyan-200 bg-cyan-50/70 text-xs space-y-1">
+           <div class="font-semibold text-cyan-950">${dcProps.name || 'Proposed Data Centre'}</div>
+           <div class="text-cyan-800">${dcProps.stage || 'Unknown stage'}${dcProps.capacity_mw != null && dcProps.capacity_mw !== '' ? ` · ${dcProps.capacity_mw} MW` : ''}${dcProps.council ? ` · ${dcProps.council}` : ''}</div>
+           ${dcProps.developer ? `<div class="text-[11px] text-cyan-700">Developer: ${dcProps.developer}</div>` : ''}
+           ${dcProps.page ? `<a href="${dcProps.page}" target="_blank" rel="noopener noreferrer" class="inline-block text-[11px] text-cyan-800 underline font-medium">View Data Centre Page &rarr;</a>` : ''}
+         </div>`
+      : '';
+
+    const dcSourceHtml = state.dataCentreMeta
+      ? `<div class="text-[11px] text-slate-400 pt-1">
+           Source: England’s Data Centre Map and Tracker${state.dataCentreMeta.accessed ? `, accessed ${state.dataCentreMeta.accessed}` : ''}
+         </div>`
+      : '';
+
     this.container.innerHTML = `
+      ${dcBannerHtml}
       <div class="p-3.5 rounded-lg border ${sensitivity.badgeClass} space-y-1.5">
         <div class="text-xs font-bold uppercase tracking-wide">${sensitivity.level}</div>
         <p class="text-xs leading-relaxed">${sensitivity.summary}</p>
       </div>
+      ${dcSourceHtml}
 
       <div class="grid grid-cols-3 gap-2 no-print">
         <button id="btn-export-pdf" class="bg-amber-600 hover:bg-amber-500 text-white text-xs font-medium py-2 px-2.5 rounded transition-colors">

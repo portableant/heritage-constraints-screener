@@ -1,0 +1,5653 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "source": "England’s Data Centre Map and Tracker",
+    "sourceUrl": "https://www.datacentremap.co.uk/england/data/england-data-centres.csv",
+    "accessed": "2026-12-20",
+    "count": 217
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2155,
+          51.6882
+        ]
+      },
+      "properties": {
+        "id": "dc01uk-equinix-hertfordshire-campus-south-mimms",
+        "name": "DC01UK / Equinix Hertfordshire Campus, South Mimms",
+        "stage": "Approved",
+        "capacity_mw": 250,
+        "developer": "Equinix; outline applicant DC01 UK Ltd",
+        "council": "Hertsmere",
+        "place": "South Mimms, Potters Bar",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 200,
+        "formal_objections": 924,
+        "support_comments": 500,
+        "petition_signatures": 5934,
+        "page": "https://www.datacentremap.co.uk/england/dc01uk-equinix-hertfordshire-campus-south-mimms/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3483,
+          51.6578
+        ]
+      },
+      "properties": {
+        "id": "ark-hilfield-park-campus-former-mercure-hotel-tylers-way",
+        "name": "Ark Hilfield Park campus, former Mercure Hotel, Tylers Way",
+        "stage": "Refused / appeal",
+        "capacity_mw": 168,
+        "developer": "Ark Data Centres (applicant Ark Estates 5 Ltd)",
+        "council": "Hertsmere",
+        "place": "Elstree / Bushey / Letchmore Heath (Watford edge)",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 255,
+        "formal_objections": 1184,
+        "support_comments": 4,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/ark-hilfield-park-campus-former-mercure-hotel-tylers-way/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1639,
+          51.6861
+        ]
+      },
+      "properties": {
+        "id": "junction-24-data-centre",
+        "name": "Junction 24 data centre (Orbital Data Centres)",
+        "stage": "Pre-application",
+        "capacity_mw": 150,
+        "developer": "Orbital Data Centres Ltd",
+        "council": "Enfield and Hertsmere",
+        "place": "Potters Bar / Hadley Wood (M25 J24)",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 170,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/junction-24-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4025,
+          51.7106
+        ]
+      },
+      "properties": {
+        "id": "bedmond-road-data-centre-campus",
+        "name": "Bedmond Road data centre campus",
+        "stage": "Approved",
+        "capacity_mw": 96,
+        "developer": "Greystoke Land Ltd",
+        "council": "Three Rivers",
+        "place": "Abbots Langley",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 210,
+        "formal_objections": 63,
+        "support_comments": 0,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/bedmond-road-data-centre-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4374,
+          51.7537
+        ]
+      },
+      "properties": {
+        "id": "plot-3-maylands-avenue",
+        "name": "Plot 3 Maylands Avenue (Amazon tape data centre)",
+        "stage": "Application lodged",
+        "capacity_mw": null,
+        "developer": "Amazon Data Services UK Ltd",
+        "council": "Dacorum",
+        "place": "Hemel Hempstead",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 0,
+        "support_comments": 1,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/plot-3-maylands-avenue/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4425,
+          51.7649
+        ]
+      },
+      "properties": {
+        "id": "45-maylands-avenue",
+        "name": "45 Maylands Avenue (Northtree)",
+        "stage": "Approved",
+        "capacity_mw": 10,
+        "developer": "Northtree Investment Management Ltd",
+        "council": "Dacorum",
+        "place": "Hemel Hempstead",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/45-maylands-avenue/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1863,
+          51.8078
+        ]
+      },
+      "properties": {
+        "id": "hertfordshire-data-centre-replacement-mundells",
+        "name": "Hertfordshire Data Centre replacement, Mundells",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "CapitaLand Ascendas REIT",
+        "council": "Welwyn Hatfield",
+        "place": "Welwyn Garden City",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/hertfordshire-data-centre-replacement-mundells/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0489,
+          51.6962
+        ]
+      },
+      "properties": {
+        "id": "google-waltham-cross-data-centre",
+        "name": "Google Waltham Cross data centre",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Google (Global Infrastructure UK Ltd)",
+        "council": "Broxbourne",
+        "place": "Waltham Cross / Cheshunt",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/google-waltham-cross-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1542,
+          51.7217
+        ]
+      },
+      "properties": {
+        "id": "google-north-weald-airfield-campus",
+        "name": "Google North Weald Airfield campus",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Google (Global Infrastructure UK Ltd)",
+        "council": "Epping Forest",
+        "place": "North Weald Bassett",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 200,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 10874,
+        "page": "https://www.datacentremap.co.uk/england/google-north-weald-airfield-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.075,
+          51.642
+        ]
+      },
+      "properties": {
+        "id": "nscale-loughton-ai-campus",
+        "name": "Nscale Loughton AI campus (Langston Road)",
+        "stage": "Approved",
+        "capacity_mw": 50,
+        "developer": "Nscale",
+        "council": "Epping Forest",
+        "place": "Loughton / Debden",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 2840,
+        "page": "https://www.datacentremap.co.uk/england/nscale-loughton-ai-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1293,
+          51.7696
+        ]
+      },
+      "properties": {
+        "id": "kao-data-harlow-campus",
+        "name": "Kao Data Harlow campus (KLON-01 to KLON-03)",
+        "stage": "Operating",
+        "capacity_mw": 17.6,
+        "developer": "Kao Data",
+        "council": "Harlow",
+        "place": "Harlow",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/kao-data-harlow-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1305,
+          51.7693
+        ]
+      },
+      "properties": {
+        "id": "kao-data-klon-04",
+        "name": "Kao Data KLON-04 (South Redevelopment Site)",
+        "stage": "Approved",
+        "capacity_mw": 36,
+        "developer": "Kao Data",
+        "council": "Harlow",
+        "place": "Harlow",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/kao-data-klon-04/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1324,
+          51.771
+        ]
+      },
+      "properties": {
+        "id": "kao-data-plot-f",
+        "name": "Kao Data Plot F (KLON-07, KLON-08)",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Kao Data (KD 6 Ltd); landowner Powerrapid Ltd separately",
+        "council": "Harlow",
+        "place": "Harlow",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/kao-data-plot-f/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.5075,
+          51.5943
+        ]
+      },
+      "properties": {
+        "id": "caineal-data-centre-a127",
+        "name": "Caineal data centre, A127 (Old Nevendon Road)",
+        "stage": "Approved",
+        "capacity_mw": 128,
+        "developer": "Caineal LLP",
+        "council": "Basildon",
+        "place": "Wickford / Basildon",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 120,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/caineal-data-centre-a127/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.5262,
+          51.7625
+        ]
+      },
+      "properties": {
+        "id": "beaulieu-park-data-centre-campus",
+        "name": "Beaulieu Park data centre campus (Project Blackwater)",
+        "stage": "Application lodged",
+        "capacity_mw": 125,
+        "developer": "Tritax Big Box REIT (Tritax Chelmsford PropCo Ltd)",
+        "council": "Chelmsford",
+        "place": "Chelmsford (north-east)",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 362,
+        "support_comments": 2,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/beaulieu-park-data-centre-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.2772,
+          51.4937
+        ]
+      },
+      "properties": {
+        "id": "google-arena-essex-data-centre-campus",
+        "name": "Google Arena Essex data centre campus",
+        "stage": "Application lodged",
+        "capacity_mw": null,
+        "developer": "Google (applicant Global Infrastructure UK Ltd)",
+        "council": "Thurrock",
+        "place": "Purfleet / Lakeside, Thurrock",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 1001,
+        "support_comments": 1,
+        "petition_signatures": 55779,
+        "page": "https://www.datacentremap.co.uk/england/google-arena-essex-data-centre-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.4016,
+          51.5096
+        ]
+      },
+      "properties": {
+        "id": "st-cleres-data-centre",
+        "name": "St Cleres data centre (Dare DC)",
+        "stage": "Application lodged",
+        "capacity_mw": 14,
+        "developer": "DARE DC Limited (applicant DARE-DC2 Ltd)",
+        "council": "Thurrock",
+        "place": "Stanford-le-Hope, Thurrock",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 71,
+        "support_comments": 6,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/st-cleres-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.3564,
+          51.4738
+        ]
+      },
+      "properties": {
+        "id": "thurrock-data-centre-and-ecology-park",
+        "name": "Thurrock Data Centre and Ecology Park (Dock Road)",
+        "stage": "Pre-application",
+        "capacity_mw": 500,
+        "developer": "Statera Energy Ltd",
+        "council": "Thurrock",
+        "place": "Tilbury, Thurrock",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 909,
+        "page": "https://www.datacentremap.co.uk/england/thurrock-data-centre-and-ecology-park/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.505,
+          51.915
+        ]
+      },
+      "properties": {
+        "id": "linmere-island-data-centre",
+        "name": "Linmere Island data centre (Amazon)",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Amazon Data Services UK Ltd",
+        "council": "Central Bedfordshire",
+        "place": "Chalton, Houghton Regis",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 4,
+        "support_comments": 0,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/linmere-island-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5,
+          52.07
+        ]
+      },
+      "properties": {
+        "id": "quest-park-data-centre-campus",
+        "name": "Quest Park data centre campus (Quest Pit)",
+        "stage": "Announced",
+        "capacity_mw": 720,
+        "developer": "Questpit Ltd",
+        "council": "National route (NSIP)",
+        "place": "Stewartby, near Bedford",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 710,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/quest-park-data-centre-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4899,
+          52.2059
+        ]
+      },
+      "properties": {
+        "id": "thurleigh-road-data-centre",
+        "name": "Thurleigh Road data centre (PACE DC)",
+        "stage": "Pre-application",
+        "capacity_mw": null,
+        "developer": "PACE DC (Pathfinder Clean Energy)",
+        "council": "Bedford",
+        "place": "Thurleigh / Milton Ernest, north of Bedford",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 80,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/thurleigh-road-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3909,
+          52.5545
+        ]
+      },
+      "properties": {
+        "id": "sibson-airfield-data-centre",
+        "name": "Sibson Airfield data centre",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Not disclosed",
+        "council": "Huntingdonshire",
+        "place": "Sibson, near Peterborough",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 0,
+        "support_comments": 1,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/sibson-airfield-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.313,
+          52.709
+        ]
+      },
+      "properties": {
+        "id": "longmarsh-green-energy",
+        "name": "Longmarsh Green Energy (solar, battery and 1GW data centre)",
+        "stage": "Pre-application",
+        "capacity_mw": 1000,
+        "developer": "EPL Norfolk Ltd (Evolution Power)",
+        "council": "National route (NSIP)",
+        "place": "Tilney St Lawrence, Fincham, Barton Bendish",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 500,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 58509,
+        "page": "https://www.datacentremap.co.uk/england/longmarsh-green-energy/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2724,
+          52.5947
+        ]
+      },
+      "properties": {
+        "id": "norwich-apex-data-centre",
+        "name": "Norwich Apex data centre",
+        "stage": "Application lodged",
+        "capacity_mw": 150,
+        "developer": "Norwich Apex Ltd",
+        "council": "South Norfolk",
+        "place": "Keswick, south Norwich",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 100,
+        "formal_objections": 1074,
+        "support_comments": 6,
+        "petition_signatures": 26938,
+        "page": "https://www.datacentremap.co.uk/england/norwich-apex-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4788,
+          52.149
+        ]
+      },
+      "properties": {
+        "id": "manton-park-data-centre-redevelopment-manton-lane",
+        "name": "Manton Park data centre redevelopment, Manton Lane",
+        "stage": "Refused / appeal",
+        "capacity_mw": null,
+        "developer": "Manton Park Ltd",
+        "council": "Bedford",
+        "place": "Bedford",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/manton-park-data-centre-redevelopment-manton-lane/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2895,
+          51.7223
+        ]
+      },
+      "properties": {
+        "id": "riverside-industrial-estate-london-colney",
+        "name": "Riverside Industrial Estate, London Colney (B8 or data centre)",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "NTT Global Data Centers",
+        "council": "St Albans",
+        "place": "London Colney",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/riverside-industrial-estate-london-colney/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4248,
+          51.6446
+        ]
+      },
+      "properties": {
+        "id": "park-house-15-19-greenhill-crescent",
+        "name": "Park House, 15-19 Greenhill Crescent (ENKA)",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "ENKA Data Centre Solutions UK Ltd",
+        "council": "Watford",
+        "place": "Watford",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/park-house-15-19-greenhill-crescent/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.2505,
+          51.9052
+        ]
+      },
+      "properties": {
+        "id": "water-circle-green-street",
+        "name": "Water Circle, Green Street (employment and data centre)",
+        "stage": "Refused / appeal",
+        "capacity_mw": null,
+        "developer": "Not disclosed",
+        "council": "Uttlesford",
+        "place": "Elsenham",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/water-circle-green-street/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0214,
+          52.2649
+        ]
+      },
+      "properties": {
+        "id": "noon-folly-farm-bar-road",
+        "name": "Noon Folly Farm, Bar Road (commercial units and data centres)",
+        "stage": "Application lodged",
+        "capacity_mw": null,
+        "developer": "Not disclosed",
+        "council": "South Cambridgeshire",
+        "place": "Longstanton",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/noon-folly-farm-bar-road/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.303,
+          51.552
+        ]
+      },
+      "properties": {
+        "id": "east-havering-data-centre-campus",
+        "name": "East Havering Data Centre Campus",
+        "stage": "Application lodged",
+        "capacity_mw": null,
+        "developer": "Digital Reef",
+        "council": "Havering",
+        "place": "North Ockendon / Upminster",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 7100,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 1843,
+        "page": "https://www.datacentremap.co.uk/england/east-havering-data-centre-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0733,
+          51.5221
+        ]
+      },
+      "properties": {
+        "id": "truman-brewery-data-centre",
+        "name": "Truman Brewery data centre (Grey Eagle Street)",
+        "stage": "Approved",
+        "capacity_mw": 3,
+        "developer": "Truman Estates Ltd (linked appeals also by Zeloof LLP)",
+        "council": "Tower Hamlets",
+        "place": "Spitalfields / Brick Lane",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 15,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 6334,
+        "page": "https://www.datacentremap.co.uk/england/truman-brewery-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0334,
+          51.4921
+        ]
+      },
+      "properties": {
+        "id": "charlton-data-centre",
+        "name": "Charlton data centre (former Stone Foundries, Woolwich Road)",
+        "stage": "Pre-application",
+        "capacity_mw": 180,
+        "developer": "GLI",
+        "council": "Greenwich",
+        "place": "Charlton",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/charlton-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0025,
+          51.5171
+        ]
+      },
+      "properties": {
+        "id": "bidder-street-data-centre",
+        "name": "Bidder Street data centre (Canning Town)",
+        "stage": "Approved",
+        "capacity_mw": 80,
+        "developer": "Legal & General, Goldacre and sineQN",
+        "council": "Newham",
+        "place": "Canning Town",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 1,
+        "support_comments": 1,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/bidder-street-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0178,
+          51.5029
+        ]
+      },
+      "properties": {
+        "id": "ada-infrastructure-royal-docks-campus",
+        "name": "Ada Infrastructure Royal Docks campus (Central Thameside West)",
+        "stage": "Under construction",
+        "capacity_mw": 210,
+        "developer": "Ada Infrastructure",
+        "council": "Newham",
+        "place": "West Silvertown, Royal Docks",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 9,
+        "support_comments": 1,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/ada-infrastructure-royal-docks-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0045,
+          51.511
+        ]
+      },
+      "properties": {
+        "id": "global-switch-london-campus",
+        "name": "Global Switch London campus (East India Dock)",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Global Switch",
+        "council": "Tower Hamlets",
+        "place": "Blackwall / East India Dock",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/global-switch-london-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0057,
+          51.511
+        ]
+      },
+      "properties": {
+        "id": "global-switch-new-data-centre-next-to-east-india-dock-house",
+        "name": "Global Switch new data centre next to East India Dock House",
+        "stage": "Approved",
+        "capacity_mw": 40,
+        "developer": "Global Switch",
+        "council": "Tower Hamlets",
+        "place": "Blackwall / East India Dock",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/global-switch-new-data-centre-next-to-east-india-dock-house/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0062,
+          51.51
+        ]
+      },
+      "properties": {
+        "id": "republic-masterplan-east-india-dock-with-data-centre",
+        "name": "Republic masterplan, East India Dock (Mulberry Place) with data centre",
+        "stage": "Approved",
+        "capacity_mw": 30,
+        "developer": "EID (General Partner) LLP",
+        "council": "Tower Hamlets",
+        "place": "Blackwall / East India Dock",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/republic-masterplan-east-india-dock-with-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0015,
+          51.5117
+        ]
+      },
+      "properties": {
+        "id": "telehouse-london-docklands-campus",
+        "name": "Telehouse London Docklands campus",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Telehouse International Corporation of Europe (KDDI)",
+        "council": "Tower Hamlets",
+        "place": "Docklands / Blackwall",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/telehouse-london-docklands-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.002,
+          51.5121
+        ]
+      },
+      "properties": {
+        "id": "telehouse-west-two",
+        "name": "Telehouse West Two",
+        "stage": "Under construction",
+        "capacity_mw": 22,
+        "developer": "Telehouse International Corporation of Europe (KDDI)",
+        "council": "Tower Hamlets",
+        "place": "Docklands / Blackwall",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/telehouse-west-two/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0183,
+          51.4968
+        ]
+      },
+      "properties": {
+        "id": "digital-realty-docklands",
+        "name": "Digital Realty Docklands (Cloud House and Cloud House West, LHR19 and LHR20)",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Digital Realty",
+        "council": "Tower Hamlets",
+        "place": "Isle of Dogs",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/digital-realty-docklands/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0149,
+          51.4982
+        ]
+      },
+      "properties": {
+        "id": "equinix-ld8",
+        "name": "Equinix LD8 (Harbour Exchange)",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Equinix",
+        "council": "Tower Hamlets",
+        "place": "Isle of Dogs",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/equinix-ld8/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1758,
+          51.5474
+        ]
+      },
+      "properties": {
+        "id": "ntt-london-1",
+        "name": "NTT London 1 (Dagenham)",
+        "stage": "Operating",
+        "capacity_mw": 64,
+        "developer": "NTT Global Data Centers",
+        "council": "Barking and Dagenham",
+        "place": "Dagenham",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/ntt-london-1/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0731,
+          51.5216
+        ]
+      },
+      "properties": {
+        "id": "digital-realty-london-city-campus",
+        "name": "Digital Realty London City campus (LON1-LON3, Hanbury Street)",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Digital Realty (formerly Interxion)",
+        "council": "Tower Hamlets",
+        "place": "Spitalfields / Brick Lane",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/digital-realty-london-city-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0872,
+          51.5241
+        ]
+      },
+      "properties": {
+        "id": "digital-realty-lhr18",
+        "name": "Digital Realty LHR18 (Oliver's Yard)",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Digital Realty",
+        "council": "Islington",
+        "place": "Shoreditch / Old Street",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/digital-realty-lhr18/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2912,
+          51.3683
+        ]
+      },
+      "properties": {
+        "id": "digital-realty-lhr13",
+        "name": "Digital Realty LHR13 (Chessington)",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Digital Realty",
+        "council": "Kingston upon Thames",
+        "place": "Chessington",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/digital-realty-lhr13/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1008,
+          51.5236
+        ]
+      },
+      "properties": {
+        "id": "volta-lon1",
+        "name": "Volta LON1 (Great Sutton Street)",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Volta Data Centres",
+        "council": "Islington",
+        "place": "Clerkenwell",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/volta-lon1/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1535,
+          51.5021
+        ]
+      },
+      "properties": {
+        "id": "belvedere-data-centre",
+        "name": "Belvedere data centre (former Borax Works, Norman Road)",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Riverside Resource Recovery Ltd (Cory group)",
+        "council": "Bexley",
+        "place": "Belvedere",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 10,
+        "support_comments": 0,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/belvedere-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3948,
+          51.5124
+        ]
+      },
+      "properties": {
+        "id": "colt-hayes-digital-park-expansion",
+        "name": "Colt Hayes Digital Park expansion (London 6, 7, 8)",
+        "stage": "Approved",
+        "capacity_mw": 97,
+        "developer": "Colt Data Centre Services",
+        "council": "Hillingdon",
+        "place": "Hayes",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 500,
+        "formal_objections": 1,
+        "support_comments": 0,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/colt-hayes-digital-park-expansion/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3941,
+          51.5096
+        ]
+      },
+      "properties": {
+        "id": "colt-london-4-and-london-5-tudor-works",
+        "name": "Colt London 4 and London 5, Tudor Works",
+        "stage": "Under construction",
+        "capacity_mw": 62.5,
+        "developer": "Colt Data Centre Services",
+        "council": "Hillingdon",
+        "place": "Hayes",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/colt-london-4-and-london-5-tudor-works/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.401,
+          51.5035
+        ]
+      },
+      "properties": {
+        "id": "ark-union-park-campus",
+        "name": "Ark Union Park campus (incl. UP4)",
+        "stage": "Operating",
+        "capacity_mw": 99,
+        "developer": "Ark Data Centres; Amazon Data Services UK holds the generator permit",
+        "council": "Hillingdon",
+        "place": "Hayes (Bulls Bridge)",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/ark-union-park-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.418,
+          51.504
+        ]
+      },
+      "properties": {
+        "id": "unit-4-silverdale-industrial-estate",
+        "name": "Unit 4 Silverdale Industrial Estate",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Not disclosed",
+        "council": "Hillingdon",
+        "place": "Hayes",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/unit-4-silverdale-industrial-estate/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4561,
+          51.4927
+        ]
+      },
+      "properties": {
+        "id": "former-sipson-garden-centre",
+        "name": "Former Sipson Garden Centre (Virtus)",
+        "stage": "Application lodged",
+        "capacity_mw": 54,
+        "developer": "Virtus Data Centres",
+        "council": "Hillingdon",
+        "place": "Sipson",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/former-sipson-garden-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.45,
+          51.5075
+        ]
+      },
+      "properties": {
+        "id": "prologis-park-west-dc5-and-dc6-conversion",
+        "name": "Prologis Park West DC5 and DC6 conversion",
+        "stage": "Application lodged",
+        "capacity_mw": 84,
+        "developer": "Prologis UK",
+        "council": "Hillingdon",
+        "place": "West Drayton (Stockley Park)",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/prologis-park-west-dc5-and-dc6-conversion/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.45,
+          51.505
+        ]
+      },
+      "properties": {
+        "id": "virtus-stockley-park-campus",
+        "name": "Virtus Stockley Park campus",
+        "stage": "Operating",
+        "capacity_mw": 112.5,
+        "developer": "Virtus Data Centres",
+        "council": "Hillingdon",
+        "place": "Hayes (Stockley Park)",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/virtus-stockley-park-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4045,
+          51.4964
+        ]
+      },
+      "properties": {
+        "id": "virtus-london2-hayes",
+        "name": "Virtus LONDON2, Hayes",
+        "stage": "Operating",
+        "capacity_mw": 12.3,
+        "developer": "Virtus Data Centres",
+        "council": "Hillingdon",
+        "place": "Hayes",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/virtus-london2-hayes/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4463,
+          51.5028
+        ]
+      },
+      "properties": {
+        "id": "cyrusone-lon2-prologis-park-heathrow",
+        "name": "CyrusOne LON2, Prologis Park Heathrow",
+        "stage": "Operating",
+        "capacity_mw": 14,
+        "developer": "CyrusOne",
+        "council": "Hillingdon",
+        "place": "West Drayton",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/cyrusone-lon2-prologis-park-heathrow/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4076,
+          51.4731
+        ]
+      },
+      "properties": {
+        "id": "haslemere-heathrow-estate-data-centre",
+        "name": "Haslemere Heathrow Estate data centre",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Kennedy Wilson (applicant; not an operator)",
+        "council": "Hounslow",
+        "place": "Cranford, Hounslow",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 90,
+        "formal_objections": 1,
+        "support_comments": 0,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/haslemere-heathrow-estate-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3709,
+          51.5033
+        ]
+      },
+      "properties": {
+        "id": "cyrusone-southall",
+        "name": "CyrusOne Southall (former Honey Monster factory)",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "CyrusOne",
+        "council": "Ealing",
+        "place": "Southall",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 600,
+        "formal_objections": 2,
+        "support_comments": 8,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/cyrusone-southall/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4018,
+          51.5003
+        ]
+      },
+      "properties": {
+        "id": "gb-two-data-centre-campus",
+        "name": "GB Two data centre campus (International Trading Estate)",
+        "stage": "Approved",
+        "capacity_mw": 256,
+        "developer": "Global Technical Realty (GTR)",
+        "council": "Ealing",
+        "place": "Southall",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 1120,
+        "formal_objections": 3,
+        "support_comments": 2,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/gb-two-data-centre-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2553,
+          51.5276
+        ]
+      },
+      "properties": {
+        "id": "vantage-lhr1-chandos-road",
+        "name": "Vantage LHR1 (London I), Chandos Road",
+        "stage": "Under construction",
+        "capacity_mw": 55,
+        "developer": "Vantage Data Centers",
+        "council": "Old Oak and Park Royal Development Corporation",
+        "place": "Park Royal",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 1,
+        "support_comments": 0,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/vantage-lhr1-chandos-road/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2717,
+          51.537
+        ]
+      },
+      "properties": {
+        "id": "premier-park-data-centre",
+        "name": "Premier Park data centre (SEGRO / Pure DC, LON02)",
+        "stage": "Approved",
+        "capacity_mw": 56,
+        "developer": "SEGRO and Pure Data Centres joint venture",
+        "council": "Old Oak and Park Royal Development Corporation",
+        "place": "Park Royal",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 122,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/premier-park-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2767,
+          51.5251
+        ]
+      },
+      "properties": {
+        "id": "ark-alliance-park-western-avenue",
+        "name": "Ark Alliance Park, Western Avenue",
+        "stage": "Under construction",
+        "capacity_mw": 50,
+        "developer": "Ark Data Centres (Ark Estates 3 Ltd)",
+        "council": "Old Oak and Park Royal Development Corporation",
+        "place": "Acton (Park Royal)",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/ark-alliance-park-western-avenue/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2581,
+          51.5281
+        ]
+      },
+      "properties": {
+        "id": "microsoft-park-royal",
+        "name": "Microsoft Park Royal (Bashley Road)",
+        "stage": "Under construction",
+        "capacity_mw": null,
+        "developer": "Goodman (developer); Microsoft",
+        "council": "Old Oak and Park Royal Development Corporation",
+        "place": "Park Royal",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/microsoft-park-royal/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2643,
+          51.5306
+        ]
+      },
+      "properties": {
+        "id": "kao-data-park-royal",
+        "name": "Kao Data Park Royal (Frogmore Industrial Estate)",
+        "stage": "Application lodged",
+        "capacity_mw": null,
+        "developer": "Kao Data",
+        "council": "Old Oak and Park Royal Development Corporation",
+        "place": "Park Royal",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/kao-data-park-royal/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2574,
+          51.5305
+        ]
+      },
+      "properties": {
+        "id": "equinix-ld9-powergate",
+        "name": "Equinix LD9, Powergate",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Equinix",
+        "council": "Old Oak and Park Royal Development Corporation",
+        "place": "Park Royal",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/equinix-ld9-powergate/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2402,
+          51.5698
+        ]
+      },
+      "properties": {
+        "id": "pure-dc-lon01-brent-cross-campus",
+        "name": "Pure DC LON01 Brent Cross campus",
+        "stage": "Under construction",
+        "capacity_mw": 90,
+        "developer": "Pure Data Centres Group",
+        "council": "Brent",
+        "place": "Neasden (Staples Corner)",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/pure-dc-lon01-brent-cross-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2628,
+          51.5563
+        ]
+      },
+      "properties": {
+        "id": "hannah-close-wembley-data-centre-option",
+        "name": "Hannah Close, Wembley (British Land) - data centre option",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "British Land Properties Ltd",
+        "council": "Brent",
+        "place": "Wembley (Neasden)",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/hannah-close-wembley-data-centre-option/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0554,
+          51.6519
+        ]
+      },
+      "properties": {
+        "id": "virtus-london1-enfield",
+        "name": "Virtus LONDON1, Enfield",
+        "stage": "Operating",
+        "capacity_mw": 4.2,
+        "developer": "Virtus Data Centres",
+        "council": "Enfield",
+        "place": "Enfield",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/virtus-london1-enfield/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2576,
+          51.5319
+        ]
+      },
+      "properties": {
+        "id": "colt-london-west-park-royal",
+        "name": "Colt London West, Park Royal",
+        "stage": "Operating",
+        "capacity_mw": 9.4,
+        "developer": "Colt Data Centre Services",
+        "council": "Old Oak and Park Royal Development Corporation",
+        "place": "Park Royal",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/colt-london-west-park-royal/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2778,
+          51.5289
+        ]
+      },
+      "properties": {
+        "id": "equinix-ld3-coronation-road",
+        "name": "Equinix LD3, Coronation Road",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Equinix",
+        "council": "Old Oak and Park Royal Development Corporation",
+        "place": "Park Royal",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/equinix-ld3-coronation-road/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4607,
+          51.4824
+        ]
+      },
+      "properties": {
+        "id": "digital-realty-lhr17-west-drayton",
+        "name": "Digital Realty LHR17, West Drayton",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Digital Realty",
+        "council": "Hillingdon",
+        "place": "West Drayton (Bath Road)",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/digital-realty-lhr17-west-drayton/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4081,
+          51.4383
+        ]
+      },
+      "properties": {
+        "id": "feltham-corporate-centre-data-centre",
+        "name": "Feltham Corporate Centre data centre",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Not disclosed",
+        "council": "Hounslow",
+        "place": "Feltham",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/feltham-corporate-centre-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7815,
+          53.304
+        ]
+      },
+      "properties": {
+        "id": "cottam-power-station-data-centre",
+        "name": "Cottam power station data centre",
+        "stage": "Announced",
+        "capacity_mw": 1000,
+        "developer": "Tritax Management, EDF UK and Holtec International",
+        "council": "Bassetlaw",
+        "place": "Cottam, Bassetlaw",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/cottam-power-station-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.255,
+          52.865
+        ]
+      },
+      "properties": {
+        "id": "ratcliffe-on-soar-power-station",
+        "name": "Ratcliffe-on-Soar power station (LDO permitting data centres)",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Uniper (site owner)",
+        "council": "Rushcliffe",
+        "place": "Ratcliffe-on-Soar, Rushcliffe",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/ratcliffe-on-soar-power-station/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.8074,
+          53.358
+        ]
+      },
+      "properties": {
+        "id": "west-burton-power-station-modular-data-centre",
+        "name": "West Burton Power Station modular data centre",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Not disclosed",
+        "council": "Bassetlaw",
+        "place": "West Burton, Bassetlaw",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/west-burton-power-station-modular-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2461,
+          53.0744
+        ]
+      },
+      "properties": {
+        "id": "sherwood-business-park-data-centre",
+        "name": "Sherwood Business Park data centre",
+        "stage": "Approved",
+        "capacity_mw": 20,
+        "developer": "Port@l Limited (linked to Portal Group)",
+        "council": "Ashfield",
+        "place": "Annesley, Ashfield",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/sherwood-business-park-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1108,
+          53.1341
+        ]
+      },
+      "properties": {
+        "id": "rufford-colliery-data-centre-and-housing",
+        "name": "Rufford Colliery data centre and housing",
+        "stage": "Pre-application",
+        "capacity_mw": null,
+        "developer": "Harworth Group",
+        "council": "Newark and Sherwood",
+        "place": "Rainworth, Newark and Sherwood",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 162,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/rufford-colliery-data-centre-and-housing/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3397,
+          53.2517
+        ]
+      },
+      "properties": {
+        "id": "erin-landfill-modular-data-centre",
+        "name": "Erin landfill modular data centre",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Era4, formerly Carbon3.ai",
+        "council": "Chesterfield",
+        "place": "Duckmanton, Chesterfield",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/erin-landfill-modular-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.53,
+          52.87
+        ]
+      },
+      "properties": {
+        "id": "findern-farm-data-centre-campus",
+        "name": "Findern Farm data centre campus (Innova)",
+        "stage": "Announced",
+        "capacity_mw": 400,
+        "developer": "Innova Renewables",
+        "council": "South Derbyshire",
+        "place": "Findern, South Derbyshire",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/findern-farm-data-centre-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1851,
+          53.0051
+        ]
+      },
+      "properties": {
+        "id": "spode-works-ai-data-centre",
+        "name": "Spode Works AI data centre",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "GreenWeaver AI Ltd with Spode Works Regeneration Ltd",
+        "council": "Stoke-on-Trent",
+        "place": "Stoke-on-Trent",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/spode-works-ai-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1755,
+          53.0745
+        ]
+      },
+      "properties": {
+        "id": "chatterley-whitfield-digital-and-energy-zone",
+        "name": "Chatterley Whitfield digital and energy zone",
+        "stage": "Announced",
+        "capacity_mw": 150,
+        "developer": "Stoke-on-Trent City Council; no developer named",
+        "council": "Stoke-on-Trent",
+        "place": "Chatterley Whitfield, Stoke-on-Trent",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/chatterley-whitfield-digital-and-energy-zone/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.8821,
+          52.497
+        ]
+      },
+      "properties": {
+        "id": "aston-cross-business-park-data-centre",
+        "name": "Aston Cross Business Park data centre",
+        "stage": "Approved",
+        "capacity_mw": 29,
+        "developer": "SUB1 Limited",
+        "council": "Birmingham",
+        "place": "Aston, Birmingham",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/aston-cross-business-park-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7639,
+          52.4344
+        ]
+      },
+      "properties": {
+        "id": "jlr-lode-lane-data-centre",
+        "name": "JLR Lode Lane data centre",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "JLR",
+        "council": "Solihull",
+        "place": "Solihull",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/jlr-lode-lane-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5286,
+          55.1417
+        ]
+      },
+      "properties": {
+        "id": "qts-cambois-data-centre-campus",
+        "name": "QTS Cambois data centre campus (former Blyth Power Station)",
+        "stage": "Under construction",
+        "capacity_mw": 720,
+        "developer": "QTS, with Renaissance Land Ltd as applicant",
+        "council": "Northumberland",
+        "place": "Cambois, near Blyth",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 400,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/qts-cambois-data-centre-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.565,
+          55.158
+        ]
+      },
+      "properties": {
+        "id": "west-sleekburn-data-centre-campus",
+        "name": "West Sleekburn data centre campus",
+        "stage": "Application lodged",
+        "capacity_mw": null,
+        "developer": "Wansbeck Regeneration Ltd",
+        "council": "Northumberland",
+        "place": "West Sleekburn, near Bedlington",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 260,
+        "support_comments": 1,
+        "petition_signatures": 2585,
+        "page": "https://www.datacentremap.co.uk/england/west-sleekburn-data-centre-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5426,
+          55.1601
+        ]
+      },
+      "properties": {
+        "id": "tbc-partners-data-centre-factory-road-cambois",
+        "name": "TBC Partners data centre, Factory Road Cambois",
+        "stage": "Pre-application",
+        "capacity_mw": null,
+        "developer": "TBC Partners",
+        "council": "Northumberland",
+        "place": "Cambois, near Blyth",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 2585,
+        "page": "https://www.datacentremap.co.uk/england/tbc-partners-data-centre-factory-road-cambois/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.128,
+          54.607
+        ]
+      },
+      "properties": {
+        "id": "teesworks-ai-data-centre-campus",
+        "name": "Teesworks AI data centre campus (Foundry site)",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Teesworks Ltd (South Tees Group); end user not confirmed",
+        "council": "Redcar and Cleveland",
+        "place": "Teesworks, near Redcar",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 700,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/teesworks-ai-data-centre-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.132,
+          54.5802
+        ]
+      },
+      "properties": {
+        "id": "wilton-international-data-centre-phase-1",
+        "name": "Wilton International data centre (Sembcorp / Digital Reef), phase 1",
+        "stage": "Approved",
+        "capacity_mw": 280,
+        "developer": "Sembcorp Utilities UK and Digital Reef GB001 Ltd",
+        "council": "Redcar and Cleveland",
+        "place": "Wilton International, near Redcar",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 200,
+        "formal_objections": 2,
+        "support_comments": 0,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/wilton-international-data-centre-phase-1/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.335,
+          54.537
+        ]
+      },
+      "properties": {
+        "id": "latos-neural-edge-data-centre-preston-farm",
+        "name": "Latos neural edge data centre, Preston Farm",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Latos Data Centres",
+        "council": "Stockton-on-Tees",
+        "place": "Preston Farm Industrial Estate, Stockton-on-Tees",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 150,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/latos-neural-edge-data-centre-preston-farm/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5851,
+          54.7859
+        ]
+      },
+      "properties": {
+        "id": "durham-university-data-centre-aykley-heads-plot-d",
+        "name": "Durham University data centre, Aykley Heads Plot D",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Durham University",
+        "council": "Durham",
+        "place": "Aykley Heads, Durham",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 4,
+        "support_comments": 0,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/durham-university-data-centre-aykley-heads-plot-d/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5039,
+          55.0171
+        ]
+      },
+      "properties": {
+        "id": "stellium-cobalt-park-campus",
+        "name": "Stellium Cobalt Park campus",
+        "stage": "Operating",
+        "capacity_mw": 80,
+        "developer": "Stellium Datacenters",
+        "council": "North Tyneside",
+        "place": "Cobalt Park, Wallsend",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/stellium-cobalt-park-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.237,
+          54.666
+        ]
+      },
+      "properties": {
+        "id": "queens-meadow-business-park-hartlepool-data-centre-site",
+        "name": "Queens Meadow Business Park, Hartlepool (Hellens) data centre site",
+        "stage": "Announced",
+        "capacity_mw": null,
+        "developer": "Hellens Group",
+        "council": "Hartlepool Development Corporation",
+        "place": "Queens Meadow, Hartlepool",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/queens-meadow-business-park-hartlepool-data-centre-site/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.605,
+          54.555
+        ]
+      },
+      "properties": {
+        "id": "burtree-garden-village-darlington-data-centre-site",
+        "name": "Burtree Garden Village, Darlington (Hellens) data centre site",
+        "stage": "Announced",
+        "capacity_mw": null,
+        "developer": "Hellens Group",
+        "council": "Darlington",
+        "place": "Burtree, north-west Darlington",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/burtree-garden-village-darlington-data-centre-site/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5188,
+          54.9356
+        ]
+      },
+      "properties": {
+        "id": "follingsby-park-data-centre-plot",
+        "name": "Follingsby Park data centre plot",
+        "stage": "Pre-application",
+        "capacity_mw": 12,
+        "developer": "Follingsby Park owner (funds managed by Westbrook Partners)",
+        "council": "Gateshead",
+        "place": "Follingsby Park, Gateshead",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/follingsby-park-data-centre-plot/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1993,
+          53.4973
+        ]
+      },
+      "properties": {
+        "id": "latos-newton-heath-bower-street",
+        "name": "Latos Newton Heath, Bower Street",
+        "stage": "Application lodged",
+        "capacity_mw": null,
+        "developer": "Latos Data Centres",
+        "council": "Manchester",
+        "place": "Newton Heath, Manchester",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/latos-newton-heath-bower-street/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3766,
+          53.4736
+        ]
+      },
+      "properties": {
+        "id": "halo-west-data-centre-peel-waters",
+        "name": "Halo West data centre, Peel Waters",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Digital Land & Development; landowner Peel Waters",
+        "council": "Salford",
+        "place": "Eccles / Irlam, Salford",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/halo-west-data-centre-peel-waters/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.4109,
+          53.4358
+        ]
+      },
+      "properties": {
+        "id": "future-point-manchester-carrington",
+        "name": "Future Point Manchester, Carrington",
+        "stage": "Announced",
+        "capacity_mw": 1400,
+        "developer": "Carlton Power and Eclipse Power Optimise",
+        "council": "Trafford",
+        "place": "Carrington, Trafford",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 250,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/future-point-manchester-carrington/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3205,
+          53.4742
+        ]
+      },
+      "properties": {
+        "id": "calibre-trafford-park-road",
+        "name": "Calibre, Trafford Park Road (data centre option)",
+        "stage": "Approved",
+        "capacity_mw": 36,
+        "developer": "Legal & General Investment Management; no operator named",
+        "council": "Trafford",
+        "place": "Trafford Park, Trafford",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/calibre-trafford-park-road/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1659,
+          53.4515
+        ]
+      },
+      "properties": {
+        "id": "kao-data-manchester-kenwood-point",
+        "name": "Kao Data Manchester (KMAN-01), Kenwood Point",
+        "stage": "Approved",
+        "capacity_mw": 33,
+        "developer": "Kao Data (KD 5 Limited)",
+        "council": "Stockport",
+        "place": "Reddish, Stockport",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 1,
+        "support_comments": 1,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/kao-data-manchester-kenwood-point/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3974,
+          53.372
+        ]
+      },
+      "properties": {
+        "id": "spodegreen-data-centre-campus",
+        "name": "Spodegreen data centre campus",
+        "stage": "Pre-application",
+        "capacity_mw": null,
+        "developer": "Innova",
+        "council": "Cheshire East",
+        "place": "Little Bollington, near Lymm",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 6267,
+        "page": "https://www.datacentremap.co.uk/england/spodegreen-data-centre-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.6028,
+          53.3861
+        ]
+      },
+      "properties": {
+        "id": "platform-bank-quay-former-unilever-site",
+        "name": "Platform @Bank Quay, former Unilever site",
+        "stage": "Application lodged",
+        "capacity_mw": null,
+        "developer": "Platform Data Centres UK / Platform DC (Dante FS Group)",
+        "council": "Warrington",
+        "place": "Warrington town centre",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 20,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 5066,
+        "page": "https://www.datacentremap.co.uk/england/platform-bank-quay-former-unilever-site/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.73,
+          53.355
+        ]
+      },
+      "properties": {
+        "id": "catalyst-business-park-moss-bank",
+        "name": "Catalyst Business Park, Moss Bank (Widnes Waterfront)",
+        "stage": "Application lodged",
+        "capacity_mw": null,
+        "developer": "FI Real Estate Management (applicant Lea Valley Limited)",
+        "council": "Halton",
+        "place": "Widnes, Halton (site also in Warrington)",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 22,
+        "support_comments": 0,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/catalyst-business-park-moss-bank/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9692,
+          53.4722
+        ]
+      },
+      "properties": {
+        "id": "bridle-road-data-centre-netherton",
+        "name": "Bridle Road data centre, Netherton",
+        "stage": "Approved",
+        "capacity_mw": 28,
+        "developer": "L51 Developments",
+        "council": "Sefton",
+        "place": "Netherton, Bootle",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/bridle-road-data-centre-netherton/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.01,
+          53.78
+        ]
+      },
+      "properties": {
+        "id": "peel-park-data-centre",
+        "name": "Peel Park data centre (Project Edison)",
+        "stage": "Approved",
+        "capacity_mw": 80,
+        "developer": "Elite UK REIT",
+        "council": "Fylde",
+        "place": "Westby with Plumptons, near Blackpool",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/peel-park-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.028,
+          53.773
+        ]
+      },
+      "properties": {
+        "id": "silicon-sands-blackpool-airport-enterprise-zone",
+        "name": "Silicon Sands, Blackpool Airport Enterprise Zone",
+        "stage": "Approved",
+        "capacity_mw": 6,
+        "developer": "Blackpool Council with Lancaster University; Hochtief named for phase one",
+        "council": "Fylde",
+        "place": "Squires Gate, Blackpool",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 1713,
+        "page": "https://www.datacentremap.co.uk/england/silicon-sands-blackpool-airport-enterprise-zone/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.51,
+          54.42
+        ]
+      },
+      "properties": {
+        "id": "pioneer-park-west-cumbria",
+        "name": "Pioneer Park (Moorside), West Cumbria",
+        "stage": "Announced",
+        "capacity_mw": null,
+        "developer": "BEC, whose members are the NDA and Cumberland Council; land owned by the NDA",
+        "council": "Cumberland",
+        "place": "Beckermet / Sellafield, West Cumbria",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/pioneer-park-west-cumbria/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3075,
+          53.4761
+        ]
+      },
+      "properties": {
+        "id": "atlasedge-columbus-way-salford",
+        "name": "AtlasEdge Columbus Way, Salford (lapsed scheme)",
+        "stage": "Stalled",
+        "capacity_mw": null,
+        "developer": "AtlasEdge",
+        "council": "Salford",
+        "place": "Salford",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/atlasedge-columbus-way-salford/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2391,
+          53.7896
+        ]
+      },
+      "properties": {
+        "id": "brunlea-hotel-basement-data-centre-keirby-walk",
+        "name": "Brunlea Hotel basement data centre, Keirby Walk",
+        "stage": "Application lodged",
+        "capacity_mw": null,
+        "developer": "Real Big Group",
+        "council": "Burnley",
+        "place": "Burnley",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/brunlea-hotel-basement-data-centre-keirby-walk/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1876,
+          53.4718
+        ]
+      },
+      "properties": {
+        "id": "modular-data-centre-clayton",
+        "name": "Modular data centre, Clayton (M11)",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Not disclosed",
+        "council": "Manchester",
+        "place": "Clayton, east Manchester",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/modular-data-centre-clayton/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2586,
+          53.3792
+        ]
+      },
+      "properties": {
+        "id": "datum-wythenshawe",
+        "name": "Datum Wythenshawe (MCR1 and MCR2)",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Datum Datacentres (formerly Teledata)",
+        "council": "Manchester",
+        "place": "Wythenshawe, Manchester",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/datum-wythenshawe/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2358,
+          53.4611
+        ]
+      },
+      "properties": {
+        "id": "equinix-manchester",
+        "name": "Equinix Manchester (MA1, MA3, MA4, MA5)",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Equinix",
+        "council": "Manchester",
+        "place": "Manchester Science Park, Trafford Wharf and Swinton (Salford)",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/equinix-manchester/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.3277,
+          51.4199
+        ]
+      },
+      "properties": {
+        "id": "ebbsfleet-ai-data-centre-campus",
+        "name": "Ebbsfleet AI Data Centre Campus (New Barn Road)",
+        "stage": "Pre-application",
+        "capacity_mw": 300,
+        "developer": "CSE52 Limited (subsidiary of Clearstone Energy Limited)",
+        "council": "National route (NSIP)",
+        "place": "Southfleet, south of Ebbsfleet, near Dartford",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 420,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 3775,
+        "page": "https://www.datacentremap.co.uk/england/ebbsfleet-ai-data-centre-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.1046,
+          51.2993
+        ]
+      },
+      "properties": {
+        "id": "shelford-data-centre-broad-oak",
+        "name": "Shelford Data Centre (Era4), Broad Oak",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Era4, on Valencia Waste Management landfill site",
+        "council": "Canterbury",
+        "place": "Shelford Farm Estate, Broad Oak Road, Canterbury",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 4,
+        "support_comments": 0,
+        "petition_signatures": 6651,
+        "page": "https://www.datacentremap.co.uk/england/shelford-data-centre-broad-oak/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.202,
+          50.968
+        ]
+      },
+      "properties": {
+        "id": "meridian-one-northlands-enterprise-park-hickstead",
+        "name": "Meridian One, Northlands Enterprise Park, Hickstead",
+        "stage": "Pre-application",
+        "capacity_mw": 100,
+        "developer": "Ambition Sales UK Ltd, trading as Meridian One",
+        "council": "Mid Sussex",
+        "place": "Hickstead, Twineham",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/meridian-one-northlands-enterprise-park-hickstead/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1758,
+          51.1275
+        ]
+      },
+      "properties": {
+        "id": "digital-realty-crawley-campus",
+        "name": "Digital Realty Crawley campus (LGW15 / LGW16)",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Digital Realty",
+        "council": "Crawley",
+        "place": "Manor Royal, Crawley",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/digital-realty-crawley-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7948,
+          51.2811
+        ]
+      },
+      "properties": {
+        "id": "ark-cody-park-campus",
+        "name": "Ark Cody Park campus",
+        "stage": "Operating",
+        "capacity_mw": 51,
+        "developer": "Ark Data Centres",
+        "council": "Hart",
+        "place": "Cody Technology Park, Ively Road, Farnborough",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 1,
+        "support_comments": 0,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/ark-cody-park-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7961,
+          51.2806
+        ]
+      },
+      "properties": {
+        "id": "datum-farnborough",
+        "name": "Datum Farnborough (FRN1 and FRN2)",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Datum Datacentres",
+        "council": "Hart",
+        "place": "Cody Technology Park, Ively Road, Farnborough",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/datum-farnborough/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.785,
+          51.274
+        ]
+      },
+      "properties": {
+        "id": "cody-technology-park-and-ball-hill-outline-scheme",
+        "name": "Cody Technology Park and Ball Hill outline scheme (includes data centre zones)",
+        "stage": "Application lodged",
+        "capacity_mw": null,
+        "developer": "Phoenix DevCo S.a r.l (agent NWS Planning)",
+        "council": "Rushmoor",
+        "place": "Ively Road, Farnborough",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 3,
+        "support_comments": 1,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/cody-technology-park-and-ball-hill-outline-scheme/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.328,
+          50.8181
+        ]
+      },
+      "properties": {
+        "id": "fawley-waterside",
+        "name": "Fawley Waterside (former Fawley Power Station)",
+        "stage": "Pre-application",
+        "capacity_mw": null,
+        "developer": "Fawley Waterside Limited",
+        "council": "New Forest",
+        "place": "Fawley, Southampton Water",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 1200,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/fawley-waterside/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.9697,
+          51.1505
+        ]
+      },
+      "properties": {
+        "id": "somerset-data-centre-horsey-level-bridgwater",
+        "name": "Somerset Data Centre, Horsey Level, Bridgwater",
+        "stage": "Pre-application",
+        "capacity_mw": 500,
+        "developer": "Express Distribution Park Ltd (agent Lichfields)",
+        "council": "Somerset",
+        "place": "Horsey, north of Bridgwater (M5 J23)",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 23481,
+        "page": "https://www.datacentremap.co.uk/england/somerset-data-centre-horsey-level-bridgwater/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.6726,
+          51.5317
+        ]
+      },
+      "properties": {
+        "id": "avonmouth-data-centre",
+        "name": "Avonmouth Data Centre (Viridor / Rivington Energy)",
+        "stage": "Application lodged",
+        "capacity_mw": 40,
+        "developer": "Rivington Energy with Viridor Energy",
+        "council": "Bristol",
+        "place": "Avonmouth, Bristol (BS11 0YU)",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/avonmouth-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2207,
+          51.4185
+        ]
+      },
+      "properties": {
+        "id": "ark-spring-park-campus-corsham",
+        "name": "Ark Spring Park campus, Corsham",
+        "stage": "Operating",
+        "capacity_mw": 55,
+        "developer": "Ark Data Centres",
+        "council": "Wiltshire",
+        "place": "Spring Park, Westwells, Corsham",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/ark-spring-park-campus-corsham/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.2147,
+          51.4188
+        ]
+      },
+      "properties": {
+        "id": "ark-spring-park-extension-land-south-of-westwells-road",
+        "name": "Ark Spring Park extension, Land South of Westwells Road",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Ark Data Centres (applicant Ark Estates 4 Ltd)",
+        "council": "Wiltshire",
+        "place": "Westwells Road, Neston, Corsham",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 50,
+        "formal_objections": 1046,
+        "support_comments": 13,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/ark-spring-park-extension-land-south-of-westwells-road/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.215,
+          51.4183
+        ]
+      },
+      "properties": {
+        "id": "hawthorn-works-data-centre-westwells",
+        "name": "Hawthorn Works data centre (Ark), Westwells",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Ark Data Centres Ltd",
+        "council": "Wiltshire",
+        "place": "Hawthorn Works, Westwells, Corsham",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/hawthorn-works-data-centre-westwells/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.165,
+          50.999
+        ]
+      },
+      "properties": {
+        "id": "devon-data-campus-valeon-alverdiscott",
+        "name": "Devon Data Campus / Valeon (Xlinks), Alverdiscott",
+        "stage": "Pre-application",
+        "capacity_mw": 1500,
+        "developer": "Xlinks",
+        "council": "Torridge",
+        "place": "Alverdiscott, between Great Torrington, Huntshaw and Weare Giffard",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 650,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 37786,
+        "page": "https://www.datacentremap.co.uk/england/devon-data-campus-valeon-alverdiscott/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7652,
+          51.5232
+        ]
+      },
+      "properties": {
+        "id": "amazon-web-services-swindon-data-centre-burderop",
+        "name": "Amazon Web Services Swindon data centre, Burderop",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Amazon Data Services UK Limited",
+        "council": "Swindon",
+        "place": "Burderop, off B4005, near Wroughton, Swindon",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/amazon-web-services-swindon-data-centre-burderop/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.9806,
+          51.2936
+        ]
+      },
+      "properties": {
+        "id": "former-raf-mast-site-data-storage-facility-dunkirk",
+        "name": "Former RAF mast site data storage facility, Dunkirk",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Not published",
+        "council": "Swale",
+        "place": "Courtenay Road, Dunkirk, near Faversham",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/former-raf-mast-site-data-storage-facility-dunkirk/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.5984,
+          51.4186
+        ]
+      },
+      "properties": {
+        "id": "medwayone-former-kingsnorth-power-station",
+        "name": "MedwayOne, former Kingsnorth Power Station (data centre floorspace)",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Not confirmed",
+        "council": "Medway",
+        "place": "Kingsnorth, Hoo St Werburgh",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/medwayone-former-kingsnorth-power-station/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.588,
+          51.454
+        ]
+      },
+      "properties": {
+        "id": "isambard-ai-and-isambard-3",
+        "name": "Isambard-AI and Isambard 3 (Bristol Centre for Supercomputing)",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "University of Bristol; UK government AI Research Resource",
+        "council": "Not confirmed",
+        "place": "Isambard Park, Bristol area",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/isambard-ai-and-isambard-3/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5164,
+          51.4757
+        ]
+      },
+      "properties": {
+        "id": "manor-farm-poyle-road",
+        "name": "Manor Farm, Poyle Road",
+        "stage": "Approved",
+        "capacity_mw": 72,
+        "developer": "Manor Farm Propco Limited",
+        "council": "Slough",
+        "place": "Poyle / Colnbrook, Slough",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 65,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 1604,
+        "page": "https://www.datacentremap.co.uk/england/manor-farm-poyle-road/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5177,
+          51.475
+        ]
+      },
+      "properties": {
+        "id": "manor-farm-west-poyle",
+        "name": "Manor Farm West, Poyle (three data centres)",
+        "stage": "Application lodged",
+        "capacity_mw": 216,
+        "developer": "Manor Farm Propco Limited",
+        "council": "Slough",
+        "place": "Poyle / Colnbrook, Slough",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 110,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 1604,
+        "page": "https://www.datacentremap.co.uk/england/manor-farm-west-poyle/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5413,
+          51.5073
+        ]
+      },
+      "properties": {
+        "id": "langley-business-centre",
+        "name": "Langley Business Centre (Microsoft)",
+        "stage": "Pre-application",
+        "capacity_mw": null,
+        "developer": "Microsoft",
+        "council": "Slough",
+        "place": "Langley, Slough",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 1604,
+        "page": "https://www.datacentremap.co.uk/england/langley-business-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5836,
+          51.5126
+        ]
+      },
+      "properties": {
+        "id": "equinix-wexham-road-campus",
+        "name": "Equinix Wexham Road campus (former AkzoNobel site)",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Equinix",
+        "council": "Slough",
+        "place": "Wexham Road, Slough",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 100,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/equinix-wexham-road-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6195,
+          51.5215
+        ]
+      },
+      "properties": {
+        "id": "equinix-slough-campus",
+        "name": "Equinix Slough campus (LD4, LD5, LD6, LD7, LD10, LD13)",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Equinix",
+        "council": "Slough",
+        "place": "Slough Trading Estate",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/equinix-slough-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6168,
+          51.5162
+        ]
+      },
+      "properties": {
+        "id": "kao-data-slough",
+        "name": "Kao Data Slough (KLON-06)",
+        "stage": "Operating",
+        "capacity_mw": 20,
+        "developer": "Kao Data",
+        "council": "Slough",
+        "place": "Slough Trading Estate",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/kao-data-slough/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.632,
+          51.521
+        ]
+      },
+      "properties": {
+        "id": "virtus-slough-campus",
+        "name": "Virtus Slough campus",
+        "stage": "Operating",
+        "capacity_mw": 145.5,
+        "developer": "Virtus Data Centres",
+        "council": "Slough",
+        "place": "Slough Trading Estate",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/virtus-slough-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4996,
+          51.5136
+        ]
+      },
+      "properties": {
+        "id": "court-lane-industrial-estate-iver",
+        "name": "Court Lane Industrial Estate, Iver",
+        "stage": "Approved",
+        "capacity_mw": 90,
+        "developer": "Affinius Capital LLC; reserved matters by UK Court Lane DC Ltd",
+        "council": "Buckinghamshire",
+        "place": "Iver",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 90,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/court-lane-industrial-estate-iver/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4985,
+          51.5195
+        ]
+      },
+      "properties": {
+        "id": "woodlands-park-landfill-iver",
+        "name": "Woodlands Park landfill, Iver",
+        "stage": "Approved",
+        "capacity_mw": 90,
+        "developer": "Greystoke Land and Altrad UK Limited",
+        "council": "Buckinghamshire",
+        "place": "Iver",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 230,
+        "formal_objections": 58,
+        "support_comments": 0,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/woodlands-park-landfill-iver/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.497,
+          51.5393
+        ]
+      },
+      "properties": {
+        "id": "land-south-of-slough-road-and-east-of-m25-iver",
+        "name": "Land south of Slough Road and east of M25, Iver (Sequence)",
+        "stage": "Approved",
+        "capacity_mw": 48,
+        "developer": "Sequence (Iver) UK Ltd",
+        "council": "Buckinghamshire",
+        "place": "Iver",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 2,
+        "support_comments": 0,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/land-south-of-slough-road-and-east-of-m25-iver/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5332,
+          51.538
+        ]
+      },
+      "properties": {
+        "id": "land-west-of-pinewood-road-iver-heath",
+        "name": "Land west of Pinewood Road, Iver Heath",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Not disclosed",
+        "council": "Buckinghamshire",
+        "place": "Iver Heath",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 235,
+        "formal_objections": 4,
+        "support_comments": 0,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/land-west-of-pinewood-road-iver-heath/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5191,
+          51.5508
+        ]
+      },
+      "properties": {
+        "id": "dromenagh-farm-shannon-group-hq-iver-heath",
+        "name": "Dromenagh Farm / Shannon Group HQ, Iver Heath",
+        "stage": "Approved",
+        "capacity_mw": 108,
+        "developer": "CyrusOne",
+        "council": "Buckinghamshire",
+        "place": "Iver Heath",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 539,
+        "formal_objections": 0,
+        "support_comments": 4,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/dromenagh-farm-shannon-group-hq-iver-heath/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5094,
+          51.5139
+        ]
+      },
+      "properties": {
+        "id": "ridgeway-distribution-centre-iver",
+        "name": "Ridgeway Distribution Centre, Iver (Amazon)",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Amazon Data Services UK Limited",
+        "council": "Buckinghamshire",
+        "place": "Iver",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 60,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/ridgeway-distribution-centre-iver/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5201,
+          51.5125
+        ]
+      },
+      "properties": {
+        "id": "land-west-of-ridgeway-distribution-centre-iver",
+        "name": "Land west of Ridgeway Distribution Centre, Iver",
+        "stage": "Pre-application",
+        "capacity_mw": null,
+        "developer": "Not disclosed",
+        "council": "Buckinghamshire",
+        "place": "Iver",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/land-west-of-ridgeway-distribution-centre-iver/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5175,
+          51.5091
+        ]
+      },
+      "properties": {
+        "id": "thorney-business-park-iver",
+        "name": "Thorney Business Park, Iver (Amazon)",
+        "stage": "Application lodged",
+        "capacity_mw": null,
+        "developer": "Amazon Data Services UK Limited",
+        "council": "Buckinghamshire",
+        "place": "Iver",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/thorney-business-park-iver/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4918,
+          51.5639
+        ]
+      },
+      "properties": {
+        "id": "denham-court-drive-denham",
+        "name": "Denham Court Drive, Denham",
+        "stage": "Application lodged",
+        "capacity_mw": 96,
+        "developer": "Mulberry Commercial Developments II Limited",
+        "council": "Buckinghamshire",
+        "place": "Denham",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 200,
+        "formal_objections": 498,
+        "support_comments": 1,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/denham-court-drive-denham/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5268,
+          51.5672
+        ]
+      },
+      "properties": {
+        "id": "former-denham-landfill-hollybush-lane",
+        "name": "Former Denham Landfill, Hollybush Lane",
+        "stage": "Pre-application",
+        "capacity_mw": 300,
+        "developer": "UK Wealth Holdings Developments",
+        "council": "Buckinghamshire",
+        "place": "Denham",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 186,
+        "support_comments": 3,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/former-denham-landfill-hollybush-lane/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.597,
+          51.587
+        ]
+      },
+      "properties": {
+        "id": "sdc-m40-campus-wapseys-wood",
+        "name": "SDC M40 Campus, Wapseys Wood (NSIP)",
+        "stage": "Pre-application",
+        "capacity_mw": 300,
+        "developer": "Slough Holdings UK Limited",
+        "council": "National route (NSIP)",
+        "place": "Gerrards Cross",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 400,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/sdc-m40-campus-wapseys-wood/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5779,
+          51.5354
+        ]
+      },
+      "properties": {
+        "id": "pinewood-nurseries-wexham-street-stoke-poges",
+        "name": "Pinewood Nurseries, Wexham Street, Stoke Poges",
+        "stage": "Stalled",
+        "capacity_mw": null,
+        "developer": "ACRE Slough Ltd",
+        "council": "Buckinghamshire",
+        "place": "Stoke Poges",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/pinewood-nurseries-wexham-street-stoke-poges/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.8308,
+          51.6775
+        ]
+      },
+      "properties": {
+        "id": "saunderton-data-centre-campus",
+        "name": "Saunderton data centre campus (former Molins site)",
+        "stage": "Approved",
+        "capacity_mw": 78,
+        "developer": "Virtus Data Centres (per Inspector's report)",
+        "council": "Buckinghamshire",
+        "place": "Saunderton",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/saunderton-data-centre-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.8046,
+          51.6072
+        ]
+      },
+      "properties": {
+        "id": "wycombe-air-park-booker",
+        "name": "Wycombe Air Park, Booker",
+        "stage": "Application lodged",
+        "capacity_mw": null,
+        "developer": "Not disclosed",
+        "council": "Buckinghamshire",
+        "place": "Booker, High Wycombe",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/wycombe-air-park-booker/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.926,
+          51.4612
+        ]
+      },
+      "properties": {
+        "id": "thames-valley-park",
+        "name": "Thames Valley Park (former Microsoft UK campus)",
+        "stage": "Application lodged",
+        "capacity_mw": 72,
+        "developer": "FH Trustees Limited (applicant)",
+        "council": "Wokingham",
+        "place": "Earley, Reading",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 65,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 6028,
+        "page": "https://www.datacentremap.co.uk/england/thames-valley-park/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.72,
+          51.56
+        ]
+      },
+      "properties": {
+        "id": "long-lane-lower-mount-farm-cookham",
+        "name": "Long Lane / Lower Mount Farm, Cookham",
+        "stage": "Pre-application",
+        "capacity_mw": 100,
+        "developer": "Greystoke Land (option on land owned by Copas Farms)",
+        "council": "Windsor and Maidenhead",
+        "place": "Cookham",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 75,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/long-lane-lower-mount-farm-cookham/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2597,
+          51.621
+        ]
+      },
+      "properties": {
+        "id": "didcot-a-former-power-station",
+        "name": "Didcot A former power station (Amazon, Didcot North Data Centre Campus)",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Amazon Data Services UK Limited",
+        "council": "Vale of White Horse",
+        "place": "Didcot",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/didcot-a-former-power-station/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2704,
+          51.6277
+        ]
+      },
+      "properties": {
+        "id": "cloudhq-lhr-campus-didcot",
+        "name": "CloudHQ LHR campus, Didcot",
+        "stage": "Under construction",
+        "capacity_mw": 101,
+        "developer": "CloudHQ",
+        "council": "Vale of White Horse",
+        "place": "Didcot",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 100,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/cloudhq-lhr-campus-didcot/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.23,
+          51.656
+        ]
+      },
+      "properties": {
+        "id": "culham-ai-growth-zone",
+        "name": "Culham AI Growth Zone",
+        "stage": "Announced",
+        "capacity_mw": 100,
+        "developer": "UK Atomic Energy Authority with a private partner",
+        "council": "South Oxfordshire",
+        "place": "Culham",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/culham-ai-growth-zone/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.0177,
+          51.423
+        ]
+      },
+      "properties": {
+        "id": "reading-quarry-erc-and-data-centre-burghfield",
+        "name": "Reading Quarry ERC and data centre, Burghfield",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Not disclosed",
+        "council": "West Berkshire",
+        "place": "Burghfield, Reading",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": 106,
+        "support_comments": 3,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/reading-quarry-erc-and-data-centre-burghfield/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.168,
+          51.249
+        ]
+      },
+      "properties": {
+        "id": "foxboro-business-park-expansion",
+        "name": "Foxboro Business Park expansion (Redhill Data Centre)",
+        "stage": "Approved",
+        "capacity_mw": 15,
+        "developer": "Castleforge; Galaxy Data Centers",
+        "council": "Reigate and Banstead",
+        "place": "Redhill",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/foxboro-business-park-expansion/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.588,
+          51.3238
+        ]
+      },
+      "properties": {
+        "id": "digital-realty-woking",
+        "name": "Digital Realty Woking (LGW14)",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Digital Realty",
+        "council": "Woking",
+        "place": "Woking",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/digital-realty-woking/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4961,
+          53.7736
+        ]
+      },
+      "properties": {
+        "id": "skelton-grange",
+        "name": "Skelton Grange (Microsoft)",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Microsoft",
+        "council": "Leeds",
+        "place": "Skelton Grange / Knostrop, Stourton, Leeds",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 350,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 45326,
+        "page": "https://www.datacentremap.co.uk/england/skelton-grange/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1294,
+          53.7125
+        ]
+      },
+      "properties": {
+        "id": "microsoft-eggborough",
+        "name": "Microsoft Eggborough",
+        "stage": "Pre-application",
+        "capacity_mw": null,
+        "developer": "Microsoft",
+        "council": "North Yorkshire",
+        "place": "Former Eggborough power station, near Goole",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/microsoft-eggborough/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.998,
+          53.732
+        ]
+      },
+      "properties": {
+        "id": "drax-power-station-data-centre",
+        "name": "Drax Power Station data centre",
+        "stage": "Pre-application",
+        "capacity_mw": 100,
+        "developer": "Drax Power Limited, with Brookfield and Radiant",
+        "council": "North Yorkshire",
+        "place": "Drax, near Selby",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/drax-power-station-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4068,
+          53.6052
+        ]
+      },
+      "properties": {
+        "id": "elsham-tech-park",
+        "name": "Elsham Tech Park",
+        "stage": "Approved",
+        "capacity_mw": 1000,
+        "developer": "Elsham Tech Park Ltd (Greystoke)",
+        "council": "North Lincolnshire",
+        "place": "Former RAF Elsham Wolds, next to Elsham Wolds Industrial Estate, near Brigg",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 900,
+        "formal_objections": 364,
+        "support_comments": 24,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/elsham-tech-park/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2702,
+          53.6215
+        ]
+      },
+      "properties": {
+        "id": "humber-tech-park",
+        "name": "Humber Tech Park",
+        "stage": "Approved",
+        "capacity_mw": 384,
+        "developer": "Humber Tech Park Ltd (Greystoke)",
+        "council": "North Lincolnshire",
+        "place": "Land south of the A160, South Killingholme",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 370,
+        "formal_objections": 63,
+        "support_comments": 3,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/humber-tech-park/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6508,
+          53.6245
+        ]
+      },
+      "properties": {
+        "id": "conesby-data-centre-campus",
+        "name": "Conesby Data Centre Campus",
+        "stage": "Pre-application",
+        "capacity_mw": null,
+        "developer": "Rivington Energy",
+        "council": "North Lincolnshire",
+        "place": "Land east of Normanby Road, north of Scunthorpe",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 14,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/conesby-data-centre-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.7655,
+          53.7925
+        ]
+      },
+      "properties": {
+        "id": "deep-green-bradford",
+        "name": "Deep Green Bradford (DG03)",
+        "stage": "Approved",
+        "capacity_mw": 5.6,
+        "developer": "Deep Green",
+        "council": "Bradford",
+        "place": "Listerhills Road, beside the Thornton Road energy centre, Bradford",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/deep-green-bradford/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.0533,
+          53.9846
+        ]
+      },
+      "properties": {
+        "id": "deep-green-york",
+        "name": "Deep Green York (York Stadium Leisure Complex)",
+        "stage": "Application lodged",
+        "capacity_mw": null,
+        "developer": "Deep Green Technologies",
+        "council": "York",
+        "place": "York Stadium Leisure Complex, Huntington, York",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/deep-green-york/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.251,
+          53.739
+        ]
+      },
+      "properties": {
+        "id": "yorkshire-energy-park-data-centre",
+        "name": "Yorkshire Energy Park data centre",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Yorkshire Energy Park, on Hull City Council land",
+        "council": "East Riding of Yorkshire",
+        "place": "Former Hedon Aerodrome, between Hull and Hedon",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 4480,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/yorkshire-energy-park-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5393,
+          53.7907
+        ]
+      },
+      "properties": {
+        "id": "aql-leeds-data-centres",
+        "name": "aql Leeds data centres (Salem Chapel and DC5)",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "aql",
+        "council": "Leeds",
+        "place": "South Bank, Leeds",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/aql-leeds-data-centres/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5492,
+          53.7997
+        ]
+      },
+      "properties": {
+        "id": "atlasedge-leeds",
+        "name": "AtlasEdge Leeds",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "AtlasEdge",
+        "council": "Leeds",
+        "place": "Leeds",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/atlasedge-leeds/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5946,
+          51.3805
+        ]
+      },
+      "properties": {
+        "id": "ark-longcross-park-campus-and-lp02-expansion",
+        "name": "Ark Longcross Park campus and LP02 expansion",
+        "stage": "Operating",
+        "capacity_mw": 54,
+        "developer": "Ark Data Centres",
+        "council": "Runnymede",
+        "place": "Longcross, Chertsey",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/ark-longcross-park-campus-and-lp02-expansion/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.0954,
+          52.3992
+        ]
+      },
+      "properties": {
+        "id": "camro-data-park-sutton",
+        "name": "Camro Data Park (Elean Business Park), Sutton",
+        "stage": "Approved",
+        "capacity_mw": 25,
+        "developer": "Lasercharm (original promoter)",
+        "council": "East Cambridgeshire",
+        "place": "Sutton / Elean Business Park, near Ely",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/camro-data-park-sutton/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.01,
+          52.1
+        ]
+      },
+      "properties": {
+        "id": "land-south-of-london-way-melbourn",
+        "name": "Land south of London Way, Melbourn",
+        "stage": "Application lodged",
+        "capacity_mw": null,
+        "developer": "Dataglow Melbourn Limited",
+        "council": "South Cambridgeshire",
+        "place": "Melbourn, near Royston",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/land-south-of-london-way-melbourn/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.38,
+          54.81
+        ]
+      },
+      "properties": {
+        "id": "tract-durham-technology-park",
+        "name": "Tract Durham Technology Park",
+        "stage": "Pre-application",
+        "capacity_mw": 500,
+        "developer": "Tract",
+        "council": "Durham",
+        "place": "Between South Hetton, Murton and Easington Lane",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 310,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 68,
+        "page": "https://www.datacentremap.co.uk/england/tract-durham-technology-park/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.12,
+          54.59
+        ]
+      },
+      "properties": {
+        "id": "wilton-data-centre",
+        "name": "Wilton Data Centre (former Croda site)",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "CTW Northern Limited",
+        "council": "Redcar and Cleveland",
+        "place": "Wilton International, near Redcar",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/wilton-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.8205,
+          54.0634
+        ]
+      },
+      "properties": {
+        "id": "salt-ayre-data-centre-lancaster",
+        "name": "Salt Ayre data centre, Lancaster",
+        "stage": "Announced",
+        "capacity_mw": null,
+        "developer": "Lancaster City Council",
+        "council": "Lancaster",
+        "place": "Salt Ayre Leisure Centre, Lancaster",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/salt-ayre-data-centre-lancaster/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.165,
+          51.87
+        ]
+      },
+      "properties": {
+        "id": "graven-hill-d1-data-centre-campus",
+        "name": "Graven Hill D1 data centre campus",
+        "stage": "Approved",
+        "capacity_mw": 435,
+        "developer": "Graven Hill Purchaser Ltd",
+        "council": "Cherwell",
+        "place": "Graven Hill, Bicester / Ambrosden",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": 600,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/graven-hill-d1-data-centre-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.247,
+          51.633
+        ]
+      },
+      "properties": {
+        "id": "didcot-technology-park",
+        "name": "Didcot Technology Park (Hill Farm, Appleford)",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Not disclosed",
+        "council": "Vale of White Horse",
+        "place": "Appleford, near Didcot",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/didcot-technology-park/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6203,
+          51.5153
+        ]
+      },
+      "properties": {
+        "id": "segro-bath-road-data-centres",
+        "name": "SEGRO Bath Road data centres (188-216 Bath Road)",
+        "stage": "Application lodged",
+        "capacity_mw": null,
+        "developer": "SEGRO",
+        "council": "Slough",
+        "place": "Slough Trading Estate (Bath Road / Galvin Road)",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/segro-bath-road-data-centres/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6335,
+          51.5255
+        ]
+      },
+      "properties": {
+        "id": "banbury-avenue-data-centre-slough-trading-estate",
+        "name": "Banbury Avenue data centre (Bay 9-13), Slough Trading Estate",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Not disclosed",
+        "council": "Slough",
+        "place": "Slough Trading Estate",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/banbury-avenue-data-centre-slough-trading-estate/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.626,
+          51.5235
+        ]
+      },
+      "properties": {
+        "id": "yondr-slough-campus",
+        "name": "Yondr Slough campus",
+        "stage": "Operating",
+        "capacity_mw": 100,
+        "developer": "Yondr Group",
+        "council": "Slough",
+        "place": "Slough",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/yondr-slough-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.64,
+          51.5262
+        ]
+      },
+      "properties": {
+        "id": "iron-mountain-london-campus",
+        "name": "Iron Mountain London campus (LON-1, LON-2, LON-3)",
+        "stage": "Operating",
+        "capacity_mw": 36,
+        "developer": "Iron Mountain Data Centers",
+        "council": "Slough",
+        "place": "Slough Trading Estate",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/iron-mountain-london-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6192,
+          51.5179
+        ]
+      },
+      "properties": {
+        "id": "gtr-gb-one-campus",
+        "name": "GTR GB One campus",
+        "stage": "Operating",
+        "capacity_mw": 40.5,
+        "developer": "Global Technical Realty",
+        "council": "Slough",
+        "place": "Slough Trading Estate",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/gtr-gb-one-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6239,
+          51.523
+        ]
+      },
+      "properties": {
+        "id": "cyrusone-lon1",
+        "name": "CyrusOne LON1",
+        "stage": "Operating",
+        "capacity_mw": 9,
+        "developer": "CyrusOne",
+        "council": "Slough",
+        "place": "Slough",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/cyrusone-lon1/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6269,
+          51.5259
+        ]
+      },
+      "properties": {
+        "id": "cyrusone-lon3",
+        "name": "CyrusOne LON3",
+        "stage": "Operating",
+        "capacity_mw": 9,
+        "developer": "CyrusOne",
+        "council": "Slough",
+        "place": "Slough",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/cyrusone-lon3/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.629,
+          51.5166
+        ]
+      },
+      "properties": {
+        "id": "cyrusone-lon4",
+        "name": "CyrusOne LON4",
+        "stage": "Operating",
+        "capacity_mw": 18,
+        "developer": "CyrusOne",
+        "council": "Slough",
+        "place": "Slough",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/cyrusone-lon4/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6271,
+          51.5159
+        ]
+      },
+      "properties": {
+        "id": "cyrusone-lon5",
+        "name": "CyrusOne LON5",
+        "stage": "Operating",
+        "capacity_mw": 18,
+        "developer": "CyrusOne",
+        "council": "Slough",
+        "place": "Slough",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/cyrusone-lon5/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1836,
+          51.8
+        ]
+      },
+      "properties": {
+        "id": "colt-london-north",
+        "name": "Colt London North",
+        "stage": "Operating",
+        "capacity_mw": 35,
+        "developer": "Colt Data Centre Services",
+        "council": "Welwyn Hatfield",
+        "place": "Welwyn Garden City",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/colt-london-north/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.1669,
+          51.5864
+        ]
+      },
+      "properties": {
+        "id": "green-mountain-lon-east",
+        "name": "Green Mountain LON-East",
+        "stage": "Operating",
+        "capacity_mw": 37,
+        "developer": "Green Mountain",
+        "council": "Havering",
+        "place": "Romford",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/green-mountain-lon-east/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.437,
+          51.763
+        ]
+      },
+      "properties": {
+        "id": "ntt-hemel-hempstead-campus",
+        "name": "NTT Hemel Hempstead campus (Hemel Hempstead 2, 3 and 4)",
+        "stage": "Operating",
+        "capacity_mw": 25.8,
+        "developer": "NTT Global Data Centers",
+        "council": "Dacorum",
+        "place": "Hemel Hempstead",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/ntt-hemel-hempstead-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2592,
+          51.533
+        ]
+      },
+      "properties": {
+        "id": "vantage-lhr2",
+        "name": "Vantage LHR2 (London II)",
+        "stage": "Operating",
+        "capacity_mw": 20,
+        "developer": "Vantage Data Centers",
+        "council": "Old Oak and Park Royal Development Corporation",
+        "place": "Park Royal",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/vantage-lhr2/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.0415,
+          51.6195
+        ]
+      },
+      "properties": {
+        "id": "ark-meridian-park",
+        "name": "Ark Meridian Park",
+        "stage": "Operating",
+        "capacity_mw": 16,
+        "developer": "Ark Data Centres",
+        "council": "Enfield",
+        "place": "Edmonton",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/ark-meridian-park/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4531,
+          51.4464
+        ]
+      },
+      "properties": {
+        "id": "serverfarm-lon1",
+        "name": "Serverfarm LON1",
+        "stage": "Operating",
+        "capacity_mw": 11.4,
+        "developer": "Serverfarm",
+        "council": "Hounslow",
+        "place": "Feltham",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/serverfarm-lon1/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.3246,
+          53.461
+        ]
+      },
+      "properties": {
+        "id": "pulsant-manchester-nw-1",
+        "name": "Pulsant Manchester NW-1",
+        "stage": "Operating",
+        "capacity_mw": 1,
+        "developer": "Pulsant",
+        "council": "Trafford",
+        "place": "Trafford Park",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/pulsant-manchester-nw-1/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3152,
+          53.5021
+        ]
+      },
+      "properties": {
+        "id": "pulsant-rotherham-yh-1",
+        "name": "Pulsant Rotherham YH-1",
+        "stage": "Operating",
+        "capacity_mw": 0.18,
+        "developer": "Pulsant",
+        "council": "Rotherham",
+        "place": "Manvers, Rotherham",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/pulsant-rotherham-yh-1/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.601,
+          54.9738
+        ]
+      },
+      "properties": {
+        "id": "pulsant-newcastle-ne-1",
+        "name": "Pulsant Newcastle NE-1",
+        "stage": "Operating",
+        "capacity_mw": 0.72,
+        "developer": "Pulsant",
+        "council": "Newcastle",
+        "place": "Newcastle upon Tyne",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/pulsant-newcastle-ne-1/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.4957,
+          55.0205
+        ]
+      },
+      "properties": {
+        "id": "pulsant-newcastle-ne-2",
+        "name": "Pulsant Newcastle NE-2",
+        "stage": "Operating",
+        "capacity_mw": 0.25,
+        "developer": "Pulsant",
+        "council": "North Tyneside",
+        "place": "North Shields",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/pulsant-newcastle-ne-2/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.89,
+          52.486
+        ]
+      },
+      "properties": {
+        "id": "pulsant-birmingham-wm-1",
+        "name": "Pulsant Birmingham WM-1",
+        "stage": "Operating",
+        "capacity_mw": 2,
+        "developer": "Pulsant",
+        "council": "Birmingham",
+        "place": "Birmingham",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/pulsant-birmingham-wm-1/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7579,
+          52.0562
+        ]
+      },
+      "properties": {
+        "id": "pulsant-milton-keynes-se-1",
+        "name": "Pulsant Milton Keynes SE-1",
+        "stage": "Operating",
+        "capacity_mw": 2.2,
+        "developer": "Pulsant",
+        "council": "Milton Keynes",
+        "place": "Milton Keynes",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/pulsant-milton-keynes-se-1/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7098,
+          51.5
+        ]
+      },
+      "properties": {
+        "id": "pulsant-maidenhead-se-2",
+        "name": "Pulsant Maidenhead SE-2",
+        "stage": "Operating",
+        "capacity_mw": 1,
+        "developer": "Pulsant",
+        "council": "Windsor and Maidenhead",
+        "place": "Maidenhead",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/pulsant-maidenhead-se-2/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.9784,
+          51.428
+        ]
+      },
+      "properties": {
+        "id": "pulsant-reading-se-3",
+        "name": "Pulsant Reading SE-3",
+        "stage": "Operating",
+        "capacity_mw": 2.8,
+        "developer": "Pulsant",
+        "council": "Reading",
+        "place": "Smallmead Road, Reading",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/pulsant-reading-se-3/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.9414,
+          51.4569
+        ]
+      },
+      "properties": {
+        "id": "pulsant-reading-se-4",
+        "name": "Pulsant Reading SE-4",
+        "stage": "Operating",
+        "capacity_mw": 0.76,
+        "developer": "Pulsant",
+        "council": "Wokingham",
+        "place": "Suttons Business Park, Reading",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/pulsant-reading-se-4/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1206,
+          51.3572
+        ]
+      },
+      "properties": {
+        "id": "pulsant-croydon-ln-1",
+        "name": "Pulsant Croydon LN-1",
+        "stage": "Operating",
+        "capacity_mw": 1.35,
+        "developer": "Pulsant",
+        "council": "Croydon",
+        "place": "Imperial Way, Croydon",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/pulsant-croydon-ln-1/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.18,
+          50.855
+        ]
+      },
+      "properties": {
+        "id": "pulsant-fareham-se-5",
+        "name": "Pulsant Fareham SE-5",
+        "stage": "Operating",
+        "capacity_mw": 3,
+        "developer": "Pulsant",
+        "council": "Fareham",
+        "place": "Fareham",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/pulsant-fareham-se-5/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.722,
+          51.522
+        ]
+      },
+      "properties": {
+        "id": "iomart-maidenhead-dc5",
+        "name": "iomart Maidenhead DC5",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "iomart",
+        "council": "Windsor and Maidenhead",
+        "place": "Maidenhead",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/iomart-maidenhead-dc5/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.29,
+          53.468
+        ]
+      },
+      "properties": {
+        "id": "iomart-manchester-trafford-wharf-dc13",
+        "name": "iomart Manchester Trafford Wharf DC13",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "iomart",
+        "council": "Trafford",
+        "place": "Trafford Wharf, Trafford Park",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/iomart-manchester-trafford-wharf-dc13/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.24,
+          53.48
+        ]
+      },
+      "properties": {
+        "id": "iomart-manchester-city-dc6-and-dc7",
+        "name": "iomart Manchester City DC6 and DC7",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "iomart",
+        "council": "Manchester",
+        "place": "Manchester",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/iomart-manchester-city-dc6-and-dc7/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.15,
+          52.953
+        ]
+      },
+      "properties": {
+        "id": "iomart-nottingham-dc3",
+        "name": "iomart Nottingham DC3",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "iomart",
+        "council": "Nottingham",
+        "place": "Nottingham",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/iomart-nottingham-dc3/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.08,
+          53.96
+        ]
+      },
+      "properties": {
+        "id": "iomart-york-dc11",
+        "name": "iomart York DC11",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "iomart",
+        "council": "York",
+        "place": "York",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/iomart-york-dc11/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.13,
+          50.795
+        ]
+      },
+      "properties": {
+        "id": "iomart-gosport-dc9",
+        "name": "iomart Gosport DC9",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "iomart",
+        "council": "Gosport",
+        "place": "Gosport",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/iomart-gosport-dc9/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.45,
+          52.915
+        ]
+      },
+      "properties": {
+        "id": "node4-derby-data-centre",
+        "name": "Node4 Derby data centre",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Node4",
+        "council": "Derby",
+        "place": "Derby",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/node4-derby-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5,
+          53.683
+        ]
+      },
+      "properties": {
+        "id": "node4-leeds-data-centre-wakefield",
+        "name": "Node4 Leeds data centre, Wakefield",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Node4",
+        "council": "Wakefield",
+        "place": "Wakefield",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/node4-leeds-data-centre-wakefield/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.9,
+          52.24
+        ]
+      },
+      "properties": {
+        "id": "node4-northampton-data-centre",
+        "name": "Node4 Northampton data centre",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Node4",
+        "council": "West Northamptonshire",
+        "place": "Northampton",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/node4-northampton-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.6198,
+          51.5171
+        ]
+      },
+      "properties": {
+        "id": "digital-realty-slough",
+        "name": "Digital Realty Slough (LHR26 and LHR27)",
+        "stage": "Operating",
+        "capacity_mw": null,
+        "developer": "Digital Realty",
+        "council": "Slough",
+        "place": "Slough Trading Estate, Slough",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/digital-realty-slough/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2859,
+          53.7265
+        ]
+      },
+      "properties": {
+        "id": "ferrybridge-data-centre-campus",
+        "name": "Ferrybridge data centre campus (Development Zone A)",
+        "stage": "Approved",
+        "capacity_mw": null,
+        "developer": "Not disclosed",
+        "council": "Wakefield",
+        "place": "Former coal yard, Kirkhaw Lane, Ferrybridge",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/ferrybridge-data-centre-campus/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.375,
+          54.565
+        ]
+      },
+      "properties": {
+        "id": "tract-stockton-on-tees-technology-park",
+        "name": "Tract Stockton-on-Tees technology park",
+        "stage": "Pre-application",
+        "capacity_mw": null,
+        "developer": "Tract",
+        "council": "Stockton-on-Tees",
+        "place": "Land near Darlington Back Lane and Yarm Back Lane, Stockton-on-Tees",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/tract-stockton-on-tees-technology-park/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.085,
+          51.345
+        ]
+      },
+      "properties": {
+        "id": "orpington-data-centre",
+        "name": "Orpington data centre (DARE DC)",
+        "stage": "Pre-application",
+        "capacity_mw": 42,
+        "developer": "DARE DC",
+        "council": "Bromley",
+        "place": "Near Cudham, Orpington",
+        "position": "approximate",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": 3404,
+        "page": "https://www.datacentremap.co.uk/england/orpington-data-centre/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2836,
+          51.7991
+        ]
+      },
+      "properties": {
+        "id": "frieze-farm-innovation-district-data-centre-oxford",
+        "name": "Frieze Farm innovation district data centre, Oxford",
+        "stage": "Application lodged",
+        "capacity_mw": null,
+        "developer": "Exeter College, Oxford",
+        "council": "Cherwell",
+        "place": "Land at Frieze Farm, Frieze Way, Gosford",
+        "position": "site centre",
+        "planning_ref": "",
+        "permanent_jobs_claimed": null,
+        "formal_objections": null,
+        "support_comments": null,
+        "petition_signatures": null,
+        "page": "https://www.datacentremap.co.uk/england/frieze-farm-innovation-district-data-centre-oxford/"
+      }
+    }
+  ]
+}
