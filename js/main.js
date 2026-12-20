@@ -10,6 +10,7 @@ const state = {
   siteFeature: null,
   bufferMeters: 500,
   results: null,
+  dataCentreMeta: null,
 };
 
 let resultsView = null;
@@ -377,6 +378,119 @@ document.getElementById('geojson-input')?.addEventListener('change', async (e) =
       'Invalid GeoJSON File'
     );
   }
+});
+
+// Load proposed data centres GeoJSON
+let dataCentreFeatures = [];
+fetch('./data/england-data-centres.geojson')
+  .then((res) => (res.ok ? res.json() : null))
+  .then((geojson) => {
+    if (!geojson) return;
+    state.dataCentreMeta = geojson.metadata || null;
+    dataCentreFeatures = geojson.features || [];
+    map.setDataCentres(geojson);
+
+    const sourceEl = document.getElementById('dc-overlay-source');
+    if (sourceEl && state.dataCentreMeta) {
+      sourceEl.textContent = `Source: England’s Data Centre Map and Tracker${
+        state.dataCentreMeta.accessed ? `, accessed ${state.dataCentreMeta.accessed}` : ''
+      }`;
+    }
+  })
+  .catch((err) => console.warn('Could not load data centres GeoJSON:', err));
+
+function renderNearbyDataCentres(originLngLat, label) {
+  const listEl = document.getElementById('dc-overlay-list');
+  const statusEl = document.getElementById('dc-overlay-status');
+  if (!listEl || !statusEl) return;
+
+  if (!dataCentreFeatures.length) {
+    statusEl.textContent = 'Data centres are still loading...';
+    listEl.innerHTML = '';
+    return;
+  }
+
+  const origin = turf.point([originLngLat.lng, originLngLat.lat]);
+  const nearest = dataCentreFeatures
+    .map((f) => ({
+      feature: f,
+      distanceKm: turf.distance(origin, f, { units: 'kilometers' }),
+    }))
+    .sort((a, b) => a.distanceKm - b.distanceKm)
+    .slice(0, 15);
+
+  statusEl.textContent = `Showing 15 nearest to ${label}`;
+  listEl.innerHTML = nearest
+    .map(({ feature, distanceKm }) => {
+      const p = feature.properties || {};
+      const cap = p.capacity_mw != null && p.capacity_mw !== '' ? ` · ${p.capacity_mw} MW` : '';
+      return `
+        <button
+          type="button"
+          data-dc-id="${p.id || ''}"
+          class="w-full text-left px-3 py-2 hover:bg-cyan-50/70 transition-colors space-y-0.5"
+        >
+          <div class="flex items-start justify-between gap-2">
+            <span class="text-xs font-medium text-slate-900 leading-snug">${p.name || 'Unnamed'}</span>
+            <span class="text-[11px] font-semibold text-cyan-700 shrink-0">${distanceKm.toFixed(1)} km</span>
+          </div>
+          <div class="text-[11px] text-slate-500">${p.stage || 'Unknown'}${cap}${p.council ? ` · ${p.council}` : ''}</div>
+        </button>
+      `;
+    })
+    .join('');
+
+  listEl.querySelectorAll('[data-dc-id]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = btn.getAttribute('data-dc-id');
+      const feature = dataCentreFeatures.find((f) => f.properties?.id === id);
+      if (!feature) return;
+      document.getElementById('dc-overlay')?.classList.add('hidden');
+      const coords = feature.geometry.coordinates;
+      map.setSite(turf.point(coords, { ...feature.properties, _isDataCentre: true }), {
+        fly: true,
+        zoom: 14,
+      });
+    });
+  });
+}
+
+document.getElementById('btn-dc-near-me')?.addEventListener('click', () => {
+  const overlay = document.getElementById('dc-overlay');
+  if (!overlay) return;
+  const willOpen = overlay.classList.contains('hidden');
+  overlay.classList.toggle('hidden');
+  if (willOpen) {
+    renderNearbyDataCentres(map.map.getCenter(), 'current map centre');
+  }
+});
+
+document.getElementById('dc-overlay-close')?.addEventListener('click', () => {
+  document.getElementById('dc-overlay')?.classList.add('hidden');
+});
+
+document.getElementById('dc-use-map-center')?.addEventListener('click', () => {
+  renderNearbyDataCentres(map.map.getCenter(), 'current map centre');
+});
+
+document.getElementById('dc-use-location')?.addEventListener('click', () => {
+  const statusEl = document.getElementById('dc-overlay-status');
+  if (!navigator.geolocation) {
+    if (statusEl) statusEl.textContent = 'Geolocation is not supported by your browser.';
+    return;
+  }
+  if (statusEl) statusEl.textContent = 'Locating you...';
+  navigator.geolocation.getCurrentPosition(
+    (pos) => {
+      const lngLat = { lng: pos.coords.longitude, lat: pos.coords.latitude };
+      map.map.flyTo({ center: [lngLat.lng, lngLat.lat], zoom: 10 });
+      renderNearbyDataCentres(lngLat, 'your location');
+    },
+    (err) => {
+      if (statusEl) statusEl.textContent = `Location unavailable (${err.message}).`;
+    },
+    { enableHighAccuracy: false, timeout: 8000 }
+  );
 });
 
 // Initialize first-use modal and automatically screen a default site on page load

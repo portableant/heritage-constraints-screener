@@ -80,6 +80,9 @@ class MapLegendControl {
           </div>
           <div class="inline-flex items-center gap-2">
             <span class="inline-flex items-center gap-1">
+              <span class="inline-block w-2 h-2 rounded-full border border-white shrink-0" style="background-color: #0891b2;"></span>Data Centres
+            </span>
+            <span class="inline-flex items-center gap-1">
               <span class="inline-block w-2.5 h-2 border-2 border-red-600 bg-red-500/20 shrink-0"></span>Site
             </span>
             <span class="inline-flex items-center gap-1">
@@ -180,6 +183,7 @@ export class MapController {
     this.drawCoords = [];
     this.isLoaded = false;
     this.pendingSite = null;
+    this.dataCentresGeoJSON = null;
     this.assetLookup = new Map();
     this.popup = new maplibregl.Popup({ closeButton: true, closeOnClick: true });
 
@@ -216,6 +220,10 @@ export class MapController {
       this._initSourcesAndLayers();
       this._bindMapEvents();
 
+      if (this.dataCentresGeoJSON) {
+        this.map.getSource('data-centres-src')?.setData(this.dataCentresGeoJSON);
+      }
+
       if (this.pendingSite) {
         const { feature, options } = this.pendingSite;
         this.pendingSite = null;
@@ -233,6 +241,7 @@ export class MapController {
     this.map.addSource('selected-asset-src', { type: 'geojson', data: empty });
     this.map.addSource('site-src', { type: 'geojson', data: empty });
     this.map.addSource('draw-src', { type: 'geojson', data: empty });
+    this.map.addSource('data-centres-src', { type: 'geojson', data: empty });
 
     // 1. Search buffer ring
     this.map.addLayer({
@@ -246,6 +255,19 @@ export class MapController {
       type: 'line',
       source: 'buffer-src',
       paint: { 'line-color': '#2563eb', 'line-width': 2, 'line-dasharray': [3, 2] },
+    });
+
+    // 1b. Proposed Data Centres
+    this.map.addLayer({
+      id: 'data-centres-circle',
+      type: 'circle',
+      source: 'data-centres-src',
+      paint: {
+        'circle-radius': 6,
+        'circle-color': '#0891b2',
+        'circle-stroke-width': 2,
+        'circle-stroke-color': '#ffffff',
+      },
     });
 
     // 2. All available heritage asset polygons within the radius
@@ -446,6 +468,20 @@ export class MapController {
         return;
       }
 
+      const dcHit = this.map.queryRenderedFeatures(e.point, {
+        layers: ['data-centres-circle'],
+      });
+      if (dcHit.length > 0) {
+        const dc = dcHit[0];
+        const coords = dc.geometry.coordinates;
+        this._showDataCentrePopup(dc, e.lngLat);
+        this.setSite(turf.point(coords, { ...dc.properties, _isDataCentre: true }), {
+          fly: true,
+          zoom: Math.max(this.map.getZoom(), 13),
+        });
+        return;
+      }
+
       const hit = this.map.queryRenderedFeatures(e.point, {
         layers: ['asset-markers', 'assets-fill'],
       });
@@ -472,7 +508,7 @@ export class MapController {
       this.finishDrawing();
     });
 
-    ['asset-markers', 'assets-fill'].forEach((layerId) => {
+    ['asset-markers', 'assets-fill', 'data-centres-circle'].forEach((layerId) => {
       this.map.on('mouseenter', layerId, () => {
         if (!this.isDrawing) this.map.getCanvas().style.cursor = 'pointer';
       });
@@ -693,6 +729,40 @@ export class MapController {
             ${geomBadge}
           </div>
           ${linkHtml}
+        </div>
+      `)
+      .addTo(this.map);
+  }
+
+  setDataCentres(geojson) {
+    this.dataCentresGeoJSON = geojson;
+    if (this.isLoaded) {
+      this.map.getSource('data-centres-src')?.setData(geojson);
+    }
+  }
+
+  _showDataCentrePopup(feature, lngLat) {
+    const p = feature.properties || {};
+    const accessed = this.dataCentresGeoJSON?.metadata?.accessed || '';
+    const capacity = p.capacity_mw != null && p.capacity_mw !== '' ? `${p.capacity_mw} MW` : 'N/A';
+    const linkHtml = p.page
+      ? `<div class="pt-1">
+           <a href="${p.page}" target="_blank" rel="noopener noreferrer" class="text-cyan-700 underline font-medium">View Data Centre Page &rarr;</a>
+         </div>`
+      : '';
+
+    this.popup
+      .setLngLat(lngLat)
+      .setHTML(`
+        <div class="text-xs space-y-1 max-w-[260px]">
+          <div class="font-semibold text-slate-900 leading-snug">${p.name || 'Proposed Data Centre'}</div>
+          <div class="text-slate-600">${p.stage || 'Unknown stage'} · ${capacity}</div>
+          ${p.developer ? `<div class="text-[11px] text-slate-500">Developer: ${p.developer}</div>` : ''}
+          ${p.council ? `<div class="text-[11px] text-slate-500">Council: ${p.council}</div>` : ''}
+          ${linkHtml}
+          <div class="pt-1 border-t border-slate-100 text-[10px] text-slate-400">
+            Source: England’s Data Centre Map and Tracker${accessed ? `, accessed ${accessed}` : ''}
+          </div>
         </div>
       `)
       .addTo(this.map);

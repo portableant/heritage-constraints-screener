@@ -1,0 +1,37 @@
+name: Update England Data Centres GeoJSON
+
+on:
+  schedule:
+    # Run once a week on Mondays at 06:00 UTC
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-data-centres:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch and parse data centres CSV
+        run: python3 scripts/fetch_data_centres.py
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet data/england-data-centres.geojson && [ -z "$(git ls-files --others --exclude-standard data/england-data-centres.geojson)" ]; then
+            echo "No changes to data/england-data-centres.geojson"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/england-data-centres.geojson
+          git commit -m "chore: update England data centres GeoJSON"
+          git push
